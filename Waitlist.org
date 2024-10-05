@@ -5,5 +5,13 @@
 | declares method that lets participants join a waitlist | WaitList |
 | declares method that lets participants leave a waitlist | Participant |
 
+** ParticipantWaitListImpl
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Implement and maintain live data of users on the participant waitlist for events | Participant | 
+| Provide methods to add and remove participants dynamically | ParticipantWaitListConfigurator |
+| Notify participants of event updates and changes | Event |
+
+
 
 
