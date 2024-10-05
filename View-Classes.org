@@ -1,4 +1,4 @@
-**MapView
+** MapView
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the event location on a map interface | Event |
