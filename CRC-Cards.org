@@ -13,3 +13,14 @@
 | QR code links to an event's description and poster upon being scanned by user | EventsDetailsView |
 | Stores hash data on a FireBase DB | AdminDb |
 | | Admin |
+
+* Waitlist
+** ParticipantWaitListConfigurator
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Interface with methods that modify the waitlist view for participants | ParticipationWaitListImpl | 
+| declares method that lets participants join a waitlist | WaitList |
+| declares method that lets participants leave a waitlist | Participant |
+
+
+
