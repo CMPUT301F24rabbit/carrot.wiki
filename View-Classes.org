@@ -1,6 +1,0 @@
-** MapView
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Display the event location on a map interface | Event |
-| Provide users directions to the event location | Participant |
-|  | Organizer |
