@@ -43,3 +43,11 @@
 | Enable functionality for organizers to manage participants on the waitlist | Organizer |
 | Interface with ParticipantWaitListImpl to manage waitlist data | Event |
 
+
+** Waitlist<User> 
+| Responsibilities | Collaborators
+|------------------+---------------|
+| Observable model that provides live data to each user and participant about the waitlist | EventDetailsView |
+| Observable model that can be created/modified by the controller and writes to FireStore| OrganizerWaitlistConfigurator |
+
+
