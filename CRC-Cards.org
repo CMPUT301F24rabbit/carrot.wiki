@@ -45,14 +45,51 @@
 
 
 ** Waitlist<User> 
-| Responsibilities | Collaborators
+| Responsibilities | Collaborators |
 |------------------+---------------|
 | Observable model that provides live data to each user and participant about the waitlist | EventDetailsView |
 | Observable model that can be created/modified by the controller and writes to FireStore| OrganizerWaitlistConfigurator |
 
 ** OrganizerHomeView
-| Responsibilities | Collaborators
+| Responsibilities | Collaborators |
 |------------------+---------------|
 | View displays home view for organizer to create/modify events | EventDetailsView |
 | View displays a few details on their current events| Event |
 
+** LogInView
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Display log in page for users | SignUpView (Assuming it is a different page) |
+| Offer password reset/forgot | AdminHomeView (Send Admin to their "homepage") |
+| Authenticate users based on their level (Entrant, Admin, Organizer) | OrganizerHomeView |
+| Send users to the correct "Homepage" after logging in | ParticipantHomeView |
+| Reload the user "save file" (Using firebase???) | Firebase |
+| Send notification if too many wrong log in attempts | Notification |
+
+** Image
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Handle Organizers uploading event posters | EditEventView |
+| Store the uploaded posters (firebase??) | EventDetailsView |
+| Validate the image size/file type | AdminHomeView |
+| Resize/Optimize the image for phones | CreateEventView |
+| Provide a link to access stored image (For admins review?) | CreateEventView |
+| Handle users uploading Profile Images | Firebase (For storing images) |
+| Store the profile pictures (firebase??) | ParticipantProfileView |
+| Validate profile picture size/file type | OrganizerProfileView |
+| Resize/Crop/Optimize for profile icon | AdminProfileView |
+
+** AdminHomeView
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Display Admin "Homepage" | LogInView |
+| Provide access to Entrant/Organizer List | AdminDb |
+| Provide access to Events | ParticipantWaitListImpl |
+| Provide access to Images | OrganizerWaitListImpl |
+| Provide access to Waitlists | Notification |
+| Provide access to app notification posting | QRCodeView |
+|  | Image |
+|  | EditEventView |
+|  | EvenDetailsView |
+|  | Firebase |
+|  | WaitList<User> |
