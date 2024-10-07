@@ -61,16 +61,14 @@
 | Responsibilities | Collaborators |
 |------------------+---------------|
 | Display Admin "Homepage" | LogInView |
-| Provide access to Entrant/Organizer List | AdminDb |
-| Provide access to Events | ParticipantWaitListImpl |
-| Provide access to Images | OrganizerWaitListImpl |
-| Provide access to Waitlists | Notification |
-| Provide access to app notification posting | QRCodeView |
-|  | Image |
-|  | EditEventView |
-|  | EvenDetailsView |
-|  | Firebase |
-|  | WaitList<User> |
+|  | AdminDb |
+| Provide access to Entrant/Organizer List | WaitList<User> |
+| Provide access to Waitlists | ParticipantWaitListImpl |
+|  | OrganizerWaitListImpl |
+| Provide access to Events | EditEventView |
+| Provide access to Images | Firebase? |
+|  | QRCodeView |
+| Provide access to app notification posting | Notification |
 
 * LogIn
 ** LogInView
