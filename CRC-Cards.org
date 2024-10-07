@@ -66,8 +66,8 @@
 | Provide access to Waitlists | ParticipantWaitListImpl |
 |  | OrganizerWaitListImpl |
 | Provide access to Events | EditEventView |
-| Provide access to Images | Firebase? |
 |  | QRCodeView |
+| Provide access to Images | Firebase? |
 | Provide access to app notification posting | Notification |
 
 * LogIn
