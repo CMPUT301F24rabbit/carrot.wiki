@@ -1,6 +1,6 @@
 * Event
 
- ** CreateEventView
+** CreateEventView
 | Responsibilities | Collaborators |
 |------------------+---------------|
 | Allow organizers to create new events| EventManagerView |
