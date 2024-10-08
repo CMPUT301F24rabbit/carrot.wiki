@@ -1,4 +1,16 @@
 * Event
+
+ ** CreateEventView
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Allow organizers to create new events| EventManagerView |
+| Validate event details before submission | User |
+| Provide options to set up a lottery and specify criteria for registration | Organizer |
+| Generate a unique promotional QR code for the event | QRCodeView |
+| Notify entrants about the event through notifications | Notifications |
+| Allow organizers to upload posters | Images |
+
+
 ** EditEventView
 | Responsibilities | Collaborators |
 |------------------+---------------|
