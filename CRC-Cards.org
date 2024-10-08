@@ -81,6 +81,20 @@
 |  | QRCodeView |
 | Provide access to Images | Firebase? |
 | Provide access to app notification posting | Notification |
+Here's the CRC card for the **ParticipantHomeView** in the format you requested:
+
+** ParticipantHomeView
+| Responsibilities | Collaborators  |
+|----------------+-------------|
+| Display a list of upcoming events available for sign-up through the lottery | EventDetailsView |
+| Show the status of the user’s lottery applications | User |
+| Provide an interface for users to join or unjoin lotteries for events | PartcipantWaitlistConfigurator |
+| Allow users to view event details, including descriptions, dates, and locations | EventDetailsView |
+| Enable users to scan promotional QR codes to view event details and sign up | QRCodeView |
+| Allow users to upload or update their profile information, including their image | User |
+| Provide notifications related to lottery outcomes | Notification |
+| Allow users to opt out of notifications from organizers and admins | Notification |
+
 
 * LogIn
 ** LogInView
