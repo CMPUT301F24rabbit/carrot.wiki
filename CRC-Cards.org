@@ -62,6 +62,15 @@
 | Observable model that provides live data to each user and participant about the waitlist | EventDetailsView |
 | Observable model that can be created/modified by the controller and writes to FireStore| OrganizerWaitlistConfigurator |
 
+** OrganizerWaitListImpl
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Manage the waiting list of entrants for a specific event created by the organizer | EventDetailsView |
+| Handle the logic for selecting entrants from the waiting list | ParticipantWaitListConfigurator |
+| Implement methods to limit the number of participants in the event | OrganizerWaitListConfigurator |
+| Update the status of entrants (e.g., accepted, declined) |
+| Trigger notifications for chosen entrants and replacements when needed |
+
 * HomeViews
 ** OrganizerHomeView
 | Responsibilities | Collaborators |
