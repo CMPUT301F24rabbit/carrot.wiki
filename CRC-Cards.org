@@ -81,7 +81,6 @@
 |  | QRCodeView |
 | Provide access to Images | Firebase? |
 | Provide access to app notification posting | Notification |
-Here's the CRC card for the **ParticipantHomeView** in the format you requested:
 
 ** ParticipantHomeView
 | Responsibilities | Collaborators  |
