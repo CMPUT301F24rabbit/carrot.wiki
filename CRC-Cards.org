@@ -33,7 +33,7 @@
 | Provide users directions to the event location | Participant |
 |  | Organizer |
 
-**EventDetailsView
+** EventDetailsView
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays detailed information about an event to users (event name, description, date, location) | OrganizerWaitListImpl
