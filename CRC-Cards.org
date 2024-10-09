@@ -33,6 +33,14 @@
 | Provide users directions to the event location | Participant |
 |  | Organizer |
 
+**EventDetailsView
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Displays detailed information about an event to users (event name, description, date, location) | OrganizerWaitListImpl
+| Allow entrants to view and join the waiting list for an event | QrCodeView |
+| Provide a view for organizers to update or edit event details | CreateEventView|
+| integrate with QR Code scanning to retrieve and display event information |  |
+
 * Waitlist
 ** ParticipantWaitListConfigurator
 | Responsibilities | Collaborators |
