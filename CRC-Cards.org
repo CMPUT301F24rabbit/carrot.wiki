@@ -79,6 +79,15 @@
 | Update the status of entrants (e.g., accepted, declined) |  |
 | Trigger notifications for chosen entrants and replacements when needed |  |
 
+* Admin
+** AdminDb<<interface>>
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Define the required database operations for managing administrators | AdminDb |
+| Include methods for managing event removal, user removal, and image removal | AdminHomeView |
+| Ensure interface is implemented by classes that interact with Firebase or other databases | Firebase integration |
+| Provide functionalities for browsing events, profiles, and images|  |
+
 * HomeViews
 ** OrganizerHomeView
 | Responsibilities | Collaborators |
