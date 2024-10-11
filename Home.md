@@ -4,7 +4,7 @@
 * Diego Arana -zyzCodes
 * Vedant Bhatt - Vedantbh03
 * Angela Boutin -nachomdw
-* Josh Gomez - jbgomez
+* Joshua Gomez - jbgomez
 * Hooriya Kazmi - HooriyaHK
 * James Tuason - jctuason
 
