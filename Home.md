@@ -18,7 +18,7 @@
 * [Work Distribution](Work-Distribution)
 
 ## Project Part 3 Deliverables
-* Addressing Feedback
+* [Addressing Feedback](Part-2-Feedback-to-Address)
 * Code Base of Prototype
 * Code Documentation
 * Test Cases
@@ -31,7 +31,7 @@
 * Tool Use
 
 ## Project Part 4 Deliverables
-* Addressing Feedback
+* [Addressing Feedback](Part-3-Feedback-to-Address)
 * Updated Code Base of Prototype
 * Updated Code Documentation
 * Updated Test Cases
