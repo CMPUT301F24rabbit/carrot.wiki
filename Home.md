@@ -12,8 +12,6 @@
 * [CRC Cards](CRC-Cards)
 * [User Interface Mockup](User-Interface-Mockup)
 * [Storyboard Sequence](Storyboard-Sequence)
-* Project Backlog
-* Tool Use
 * [Use Case Specifications](User-Stories)
 * [Project Timeline/Release Plan](Project-Timeline/Release-Plan)
 * [Glossary](Glossary)
