@@ -1,1 +1,45 @@
-Welcome to the carrot wiki!
+**# Welcome to the carrot wiki!**
+
+## Team Members:
+* Diego Arana -zyzCodes
+* Vedant Bhatt - Vedantbh03
+* Angela Boutin -nachomdw
+* Josh Gomez - jbgomez
+* Hooriya Kazmi - HooriyaHK
+* James Tuason - jctuason
+
+## Project Part 2 Deliverables
+* CRC Cards
+* User Interface Mockup
+* Storyboard Sequence
+* Project Backlog
+* Tool Use
+* Use Case Specifications
+* Project Timeline/Release Plan
+* Glossary
+* Work Distribution
+
+## Project Part 3 Deliverables
+* Addressing Feedback
+* Code Base of Prototype
+* Code Documentation
+* Test Cases
+* UML Class Diagram
+* Updated Project Backlog
+* Updated User Interface Mockup
+* Updated Storyboard Sequence
+* Sprint Planning/Reviews
+* Demonstration
+* Tool Use
+
+## Project Part 4 Deliverables
+* Addressing Feedback
+* Updated Code Base of Prototype
+* Updated Code Documentation
+* Updated Test Cases
+* Updated Project Backlog
+* Updated User Interface Mockups
+* Updated Storyboard Sequence
+* Sprint Planning/Reviews
+* Demonstration
+* Tool Use
