@@ -99,13 +99,12 @@
 | Responsibilities | Collaborators |
 |------------------+---------------|
 | Display Admin "Homepage" | LogInView |
-|  | AdminDb |
 | Provide access to Entrant/Organizer List | WaitList<User> |
 | Provide access to Waitlists | ParticipantWaitListImpl |
 |  | OrganizerWaitListImpl |
 | Provide access to Events | EditEventView |
 |  | QRCodeView |
-| Provide access to Images | Firebase? |
+| Provide access to Images | AdminDb |
 | Provide access to app notification posting | Notification |
 
 ** ParticipantHomeView
@@ -125,11 +124,11 @@
 ** LogInView
 | Responsibilities | Collaborators |
 |------------------+---------------|
-| Display log in page for users | SignUpView (Assuming it is a different page) |
-| Offer password reset/forgot | AdminHomeView (Send Admin to their "homepage") |
+| Display log in page for users | SignUpView |
+| Offer password reset/forgot | AdminHomeView |
 | Authenticate users based on their level (Entrant, Admin, Organizer) | OrganizerHomeView |
 | Send users to the correct "Homepage" after logging in | ParticipantHomeView |
-| Reload the user "save file" (Using firebase???) | Firebase |
+| Reload the user "save file" | Firebase Integration |
 | Send notification if too many wrong log in attempts | Notification |
 
 * Image
@@ -137,11 +136,11 @@
 | Responsibilities | Collaborators |
 |------------------+---------------|
 | Handle Organizers uploading event posters | EditEventView |
-| Store the uploaded posters (firebase??) | EventDetailsView |
+| Store the uploaded posters | EventDetailsView |
 | Validate the image size/file type | AdminHomeView |
 | Resize/Optimize the image for phones | CreateEventView |
-| Provide a link to access stored image (For admins review?) | CreateEventView |
-| Handle users uploading Profile Images | Firebase (For storing images) |
+| Provide a link to access stored image | CreateEventView |
+| Handle users uploading Profile Images | Firebase Integration |
 | Store the profile pictures (firebase??) | ParticipantProfileView |
 | Validate profile picture size/file type | OrganizerProfileView |
 | Resize/Crop/Optimize for profile icon | AdminProfileView |
