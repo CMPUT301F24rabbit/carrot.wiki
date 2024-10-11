@@ -6,7 +6,10 @@
 *
 
 ## Angela
-*
+* Did CRC Cards for LogInView, Image, AdminHomeView
+* Entered User Stories into backlog
+* Created Wiki and made pages for:
+
 
 ## Josh
 *
