@@ -16,7 +16,7 @@
 * Tool Use
 * [Use Case Specifications](User-Stories)
 * Project Timeline/Release Plan
-* Glossary
+* [Glossary](Glossary)
 * Work Distribution
 
 ## Project Part 3 Deliverables
