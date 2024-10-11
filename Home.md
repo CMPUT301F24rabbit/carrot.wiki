@@ -9,7 +9,7 @@
 * James Tuason - jctuason
 
 ## Project Part 2 Deliverables
-* CRC Cards
+* [CRC Cards](CRC-Cards)
 * User Interface Mockup
 * Storyboard Sequence
 * Project Backlog
