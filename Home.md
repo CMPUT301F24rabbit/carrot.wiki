@@ -14,7 +14,7 @@
 * Storyboard Sequence
 * Project Backlog
 * Tool Use
-* [Use Case Specifications](Use-Case-Specifications)
+* [Use Case Specifications](User-Stories)
 * Project Timeline/Release Plan
 * Glossary
 * Work Distribution
