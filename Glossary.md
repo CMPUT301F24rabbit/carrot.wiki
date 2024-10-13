@@ -5,22 +5,21 @@ An application that _blah_. This application is the focus of this project.
 
 ## People
 ### User
-Any person who uses `APP NAME`. [1] Oxford Dictionary      
+Any person who uses `APP NAME`. [1]         
 
 ### Entrant
-A user who is attempting to gain admission to an event. [2] Oxford dictionary
-
+A user who is attempting to gain admission to an event. [2]     
 
 ### Organizer
-A user who arranges an event. [3] Oxford dictionary
+A user who arranges an event. They must have an attached facility. [3]     
 
 ### Administrator
-A user who oversees the tasks necessary to run 'APP NAME' [4] Oxford dictionary
+A user who oversees the tasks necessary to run 'APP NAME' [4]     
 
-## User Profiles
+## User Profile
 
 ### Username
-The unique identifier that represents a user. [5] Oxford dictionary   
+The unique identifier that represents a user. [5]      
 
 ### Name
 The full name of the individual who created the profile.   
@@ -59,11 +58,8 @@ The act of a user/entrant declining an invitation to an event once chosen from t
 ### Wait
 The act of a user/entrant joining a waitlist when an event has completed its initial lottery selection to hopefully be selected when someone declines an invitation to the event.
 
-### 
-
-## User/Entrant Status
-
-## Waitlists
+### Create Event
+The act of an organizer creating an event, tied to their facility, that entrants may join.    
 
 ## Event List
 ### Wait List
@@ -95,11 +91,50 @@ This screen is the first screen every user will see. It will allow them to input
 ### Registration Screen
 This screen is used to create an account on 'APP NAME'. It allows the user to add their information, username, email, phone number, and location.
 
-### Home Screen
-This screen is where every user goes to after logging in and is customized depending on if they are an entrant, organizer or administrator. It  allows them to navigate 'APP NAME' in addition to informing the user if they have any unseen notifications.    
+### Entrant Home Screen
+This screen is where every entrant user goes to after logging in. The entrant home screen allows the entrant to:          
+* View events the entrant has joined.    
+* Change their user profile information.      
+* View any notifications the entrant may have received.        
+* 
 
-### Event Screen
-This screen is where a user can view the details of an event including, location, date, QR code, poster image and time in addition to other more event specific details. Entrants may  join the waitlist for this event, as well as opt in and out of notifications for the event.    
+### Organizer Home Screen
+This screen is where every organizer user goes to after logging in. The organizer home screen allows the organizer to:         
+* View events the organizer has created.     
+* Create an event.     
+* Change their user profile information. 
+* View any notifications the organizer may have received.      
+
+### Administrator Home Screen
+This screen is where every administrator user goes to after logging in. The administrator home screen allows the administrator to:        
+* View uploaded images.    
+* View created events.    
+* View event list.    
+* View list of entrants.    
+* View list of organizers.    
+
+### Entrant Event Screen
+This screen is where an entrant can view the details of an event which include:
+* View event poster.    
+* Join event waitlist.    
+* Enable/disable notifications from the event.    
+* View event information       
+        * Date   
+        * Location   
+        * Time    
+        * Other details   
+* Unjoin event waitlist if they have already joined it.         
+
+### Organizer Event Screen   
+This screen is where an organizer can view/edit the details of their event which include:
+* Cancel event.       
+* Add poster image to event.    
+* Add QR code to event.   
+* Add information about the event.    
+        * Date   
+        * Location   
+        * Time     
+        * Other details
 
 ### Profile Screen
 This screen is where a user can view the details of their account. They may change their profile picture, name, email, phone number or location.    
@@ -107,16 +142,18 @@ This screen is where a user can view the details of their account. They may chan
 ### Notification Screen
 This screen lists any notifications a user may have.   
 
-
 ## References
-[1]
-[2]
-[3]
-[4]
-[5]
-[6]
-[7]
-[8]
-[9]
+[1] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=user]     
+[2] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?scope=Entries&q=entrant]      
+[3] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=organizer]      
+[4] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=administrator]     
+[5] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=username]     
+[6] Adapted from Oxford Dictionary     
+[7]    
+[8]     
+[9]     
 
 ## License
+Copyright (c) 2024 CMPUT301F24T'TEAM NUMBER'
+
+'NOT SURE WHAT LISCENCE WE WANNA GO WITH'
