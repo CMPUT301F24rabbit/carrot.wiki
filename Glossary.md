@@ -143,11 +143,11 @@ This screen is where a user can view the details of their account. They may chan
 This screen lists any notifications a user may have.   
 
 ## References
-[1] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=user]     
-[2] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?scope=Entries&q=entrant]      
-[3] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=organizer]      
-[4] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=administrator]     
-[5] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=username]     
+[1] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=user](https://www.oed.com/search/dictionary/?q=user). Accessed October 12, 2024     
+[2] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?scope=Entries&q=entrant](https://www.oed.com/search/dictionary/?scope=Entries&q=entrant). Accessed October 12, 2024     
+[3] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=organizer](https://www.oed.com/search/dictionary/?q=organizer). Accessed October 12, 2024      
+[4] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=administrator](https://www.oed.com/search/dictionary/?q=administrator). Accessed October 12, 2024     
+[5] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=username](https://www.oed.com/search/dictionary/?q=username). Accessed October 12, 2024     
 [6] Adapted from Oxford Dictionary     
 [7]    
 [8]     
