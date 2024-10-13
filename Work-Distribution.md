@@ -12,7 +12,9 @@
 
 
 ## Josh
-*
+* Did CRC cards for ParticipantWaitListImpl, MapView, OrganizerWaitListConfigurator
+* Worked on Organizer Views and linking storyboard with Diego
+* Updated backlog with assigned User Stories
 
 ## Hooriya
 *
