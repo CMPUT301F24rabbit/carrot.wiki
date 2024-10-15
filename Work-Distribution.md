@@ -9,7 +9,7 @@
 
 ## Angela
 * Did CRC Cards for LogInView, Image, AdminHomeView
-* Drafted rough version of Entrant User Interface
+* Drafted rough version of Entrant User Interface with Hooriya
 * Entered User Stories into backlog: 03.06.01, 03.03.01, 02.07.02, 02.05.03, 01.05.01, 01.03.03, 01.03.02, 01.03.01, 02.02.03, 01.08.01
 * Created Wiki and made pages for: Home Page, Feedback Page, Glossary, Project Timeline, Storyboard Sequence Outline, User Interface Mockup Outline, User Stories, and the Work Distribution page in addition to my work for it.
 
