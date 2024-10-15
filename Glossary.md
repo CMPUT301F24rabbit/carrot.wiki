@@ -1,7 +1,7 @@
 # Glossary
 
 ## App Name
-An application that _blah_. This application is the focus of this project. 
+An application that allows users to sign up for events at community centers by entering a lottery system. This application is the focus of this project. 
 
 ## People
 ### User
