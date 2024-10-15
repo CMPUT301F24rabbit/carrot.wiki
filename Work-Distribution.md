@@ -1,6 +1,8 @@
 # Part 2
 ## Diego
-*
+* Worked on Organizer Views and storyboard
+* Did CRC Cards for WaitList<User> (Live data of users), OrganizerHomeView, AdminDb class
+* Updated wiki and backlog tasks
 
 ## Vedant
 *
