@@ -5,7 +5,10 @@
 * Updated wiki and backlog tasks
 
 ## Vedant
-*
+* Worked on the Admin view and Login/ Signup screen UI and Story board
+* Uploaded user senarios  01.05.02,  02.01.02, 02.04.02, 02.06.02 to the Backlog.
+* Completed 3 CRC cards for OrganizerWaitListImpl, EventDetailsView, AdminDb <<interface>> 
+
 
 ## Angela
 * Did CRC Cards for LogInView, Image, AdminHomeView
