@@ -1,11 +1,11 @@
 # Glossary
 
-## App Name
+## App Name TBD
 An application that allows users to sign up for events at community centers by entering a lottery system. This application is the focus of this project. 
 
 ## People
 ### User
-Any person who uses `APP NAME`. [1]         
+Any person who uses `APP NAME TBD`. [1]         
 
 ### Entrant
 A user who is attempting to gain admission to an event. [2]     
@@ -14,7 +14,7 @@ A user who is attempting to gain admission to an event. [2]
 A user who arranges an event. They must have an attached facility. [3]     
 
 ### Administrator
-A user who oversees the tasks necessary to run `APP NAME` [4]     
+A user who oversees the tasks necessary to run `APP NAME TBD` [4]     
 
 ## User Profile
 
@@ -41,7 +41,7 @@ The location where the individual who created the profile is located.
 The collection of personalized data that define a user. This data is primarily a username or email and password but could also be a phone number.   
 
 ### Register
-The act of a user signing up with a username/email and password, or phone number, to create an account and gain access to 'APP NAME'
+The act of a user signing up with a username/email and password, or phone number, to create an account and gain access to `APP NAME TBD`
 
 ### Sign In
 The act of a user signing into their account with their username/email and password, or phone number.
@@ -86,10 +86,10 @@ A list of all events that have a wait list.
 
 ## Views
 ### Login Screen
-This screen is the first screen every user will see. It will allow them to input their username/email and password, or phone number to gain access to `APP NAME`. There is an  option to create a new account, or find a forgotten/lost password.    
+This screen is the first screen every user will see. It will allow them to input their username/email and password, or phone number to gain access to `APP NAME TBD`. There is an  option to create a new account, or find a forgotten/lost password.    
 
 ### Registration Screen
-This screen is used to create an account on `APP NAME`. It allows the user to add their information, username, email, phone number, and location.
+This screen is used to create an account on `APP NAME TBD`. It allows the user to add their information, username, email, phone number, and location.
 
 ### Entrant Home Screen
 This screen is where every entrant user goes to after logging in. The entrant home screen allows the entrant to:          
