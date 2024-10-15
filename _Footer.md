@@ -1,1 +1,4 @@
-<img width="753" alt="test" src="https://github.com/user-attachments/assets/8e521daf-9f3f-4eb8-b76f-62230e5a3776">
+
+![admi](https://github.com/user-attachments/assets/61255ffb-39c6-4b4f-909c-8ee28433d833)
+
+![Organizer UI Mock Ups](https://github.com/user-attachments/assets/5273c35e-17ef-47ee-ad29-ef6d1e6166b9)
