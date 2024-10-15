@@ -86,10 +86,10 @@ A list of all events that have a wait list.
 
 ## Views
 ### Login Screen
-This screen is the first screen every user will see. It will allow them to input their username/email and password, or phone number to gain access to 'APP NAME'. There is an  option to create a new account, or find a forgotten/lost password.    
+This screen is the first screen every user will see. It will allow them to input their username/email and password, or phone number to gain access to `APP NAME`. There is an  option to create a new account, or find a forgotten/lost password.    
 
 ### Registration Screen
-This screen is used to create an account on 'APP NAME'. It allows the user to add their information, username, email, phone number, and location.
+This screen is used to create an account on `APP NAME`. It allows the user to add their information, username, email, phone number, and location.
 
 ### Entrant Home Screen
 This screen is where every entrant user goes to after logging in. The entrant home screen allows the entrant to:          
