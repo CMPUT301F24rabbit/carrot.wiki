@@ -75,8 +75,8 @@
 | Manage the waiting list of entrants for a specific event created by the organizer | EventDetailsView |
 | Handle the logic for selecting entrants from the waiting list | ParticipantWaitListConfigurator |
 | Implement methods to limit the number of participants in the event | OrganizerWaitListConfigurator |
-| Update the status of entrants (e.g., accepted, declined) |  |
-| Trigger notifications for chosen entrants and replacements when needed |  |
+| Update the status of entrants (e.g., accepted, declined) |  
+| Trigger notifications for chosen entrants and replacements when needed |  
 
 ** AdminDb<<interface>>
 | Responsibilities | Collaborators |
