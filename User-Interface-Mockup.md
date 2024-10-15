@@ -18,4 +18,4 @@
 ![Entrant-Views3](https://github.com/user-attachments/assets/6c804103-aabe-49b0-954f-185e105c7e6e)
 
 ## LOG IN/SIGN UP VIEWS
-![login](https://github.com/user-attachments/assets/9de5591b-455d-43d9-9b2a-03095f24a923)
+![Login-Sign-Up-Views](https://github.com/user-attachments/assets/63434b45-ae53-44a5-ae5d-82aa52445bb1)
