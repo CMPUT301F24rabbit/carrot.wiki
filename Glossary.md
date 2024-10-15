@@ -14,7 +14,7 @@ A user who is attempting to gain admission to an event. [2]
 A user who arranges an event. They must have an attached facility. [3]     
 
 ### Administrator
-A user who oversees the tasks necessary to run 'APP NAME' [4]     
+A user who oversees the tasks necessary to run `APP NAME` [4]     
 
 ## User Profile
 
@@ -148,12 +148,12 @@ This screen lists any notifications a user may have.
 [3] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=organizer](https://www.oed.com/search/dictionary/?q=organizer). Accessed October 12, 2024      
 [4] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=administrator](https://www.oed.com/search/dictionary/?q=administrator). Accessed October 12, 2024     
 [5] Adapted from Oxford Dictionary [https://www.oed.com/search/dictionary/?q=username](https://www.oed.com/search/dictionary/?q=username). Accessed October 12, 2024     
-[6] Adapted from Oxford Dictionary     
+[6]         
 [7]    
 [8]     
 [9]     
 
 ## License
-Copyright (c) 2024 CMPUT301F24T'TEAM NUMBER'
+Copyright (c) 2024 CMPUT301F24T`TEAM NUMBER`
 
-'NOT SURE WHAT LISCENCE WE WANNA GO WITH'
+`NOT SURE WHAT LISCENCE WE WANNA GO WITH`
