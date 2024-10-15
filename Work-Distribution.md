@@ -23,7 +23,9 @@
 *
 
 ## James
-* 
+* Did CRC Cards for ParticipantWaitListConfigurator, EditEventView, QrCodeView
+* Worked on mockup UI admin views and storyboard with Vedant
+* Entered assigned backlog tasks into wiki
 
 ***
 # Part 3
