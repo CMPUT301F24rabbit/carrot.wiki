@@ -38,9 +38,11 @@
 | US 01.05.03 | Entrant can decline when chosen | 2 | N |
 | US 01.06.01 | Entrant view event details via QR Code | 5 | N |
 | US 01.06.02 | Entrant sign up to event via QR Code | 1 | N |
+| US 01.08.01 | Entrant warned before joining waitlist with geolocation on | 2 | N |
 | US 02.01.01 | Organizer create unique QR code when creating event | 2 | N |
 | US 02.01.02 | Organizer store hash data of generated QR Code | 3 | N |
 | US 02.02.02 | Organizer view joined entrant locations | 5 | N |
+| US 02.02.03 | Organizer enable/disable geolocation for event | 2 | N |
 | US 02.04.01 | Organizer upload event poster | 3 | N |
 | US 02.04.02 | Organizer update event poster | 3 | N |
 | US 02.05.01 | Organizer send notifications to chosen entrants | 3 | N |
