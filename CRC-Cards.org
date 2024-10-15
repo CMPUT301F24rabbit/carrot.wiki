@@ -24,22 +24,20 @@
 | Displays a QR code unique to the specific event it is linked to | Organizer |
 | QR code links to an event's description and poster upon being scanned by user | EventsDetailsView |
 | Stores hash data on a FireBase DB | AdminDb |
-| | Admin |
 
 ** MapView
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the event location on a map interface | Event |
 | Provide users directions to the event location | Participant |
-|  | Organizer |
 
 ** EventDetailsView
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays detailed information about an event to users (event name, description, date, location) | OrganizerWaitListImpl
+| Displays detailed information about an event to users (event name, description, date, location) | OrganizerWaitListImpl | 
 | Allow entrants to view and join the waiting list for an event | QrCodeView |
 | Provide a view for organizers to update or edit event details | CreateEventView|
-| integrate with QR Code scanning to retrieve and display event information |  |
+| Integrate with QR Code scanning to retrieve and display event information | AdminDB |
 
 * Waitlist
 ** ParticipantWaitListConfigurator
@@ -69,6 +67,7 @@
 |------------------+---------------|
 | Observable model that provides live data to each user and participant about the waitlist | EventDetailsView |
 | Observable model that can be created/modified by the controller and writes to FireStore| OrganizerWaitlistConfigurator |
+| Should store all users from a specific event | Notification |
 
 ** OrganizerWaitListImpl
 | Responsibilities | Collaborators |
@@ -79,14 +78,20 @@
 | Update the status of entrants (e.g., accepted, declined) |  |
 | Trigger notifications for chosen entrants and replacements when needed |  |
 
-* Admin
 ** AdminDb<<interface>>
 | Responsibilities | Collaborators |
 |------------------+---------------|
-| Define the required database operations for managing administrators | AdminDb |
+| Define the required database operations for managing administrators | AdminDbImpl |
 | Include methods for managing event removal, user removal, and image removal | AdminHomeView |
-| Ensure interface is implemented by classes that interact with Firebase or other databases | Firebase integration |
-| Provide functionalities for browsing events, profiles, and images|  |
+| Methods for writing editing and deleting Events | Event |
+| Methods for writing, editing, and deleting Users table | Users | 
+| Methods for writing, editing, and deleting Notifications table | Notifications|
+| Methods for writing, editing, and deleting into Waitlist table | Waitlist<User> |
+
+** AdminDBImpl
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Capable of querying, writing, editing, and deleting to FireStore Database | AdminDB |
 
 * HomeViews
 ** OrganizerHomeView
@@ -94,6 +99,9 @@
 |------------------+---------------|
 | View displays home view for organizer to create/modify events | EventDetailsView |
 | View displays a few details on their current events| Event |
+| Displays information to the user about their events | User |
+| Lets a user edit their details | EditUserView
+
 
 ** AdminHomeView
 | Responsibilities | Collaborators |
@@ -152,3 +160,9 @@
 |------------------+---------------|
 | Display notifications to users about event sign-ups and lottery results | User |
 | Allow users to manage their notification preferences (e.g., enable/disable)| EventDetailsView |
+
+* EditUserView
+
+| Responsibilities | Collaborators |
+|------------------+---------------|
+| Lets the user edit their user specific details like name, email  | User |
