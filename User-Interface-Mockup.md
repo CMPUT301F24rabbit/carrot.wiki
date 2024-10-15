@@ -8,8 +8,10 @@
 ![Admin-Storyboard](https://github.com/user-attachments/assets/45d6feb0-c355-4149-b8f0-3468989cd017)
 
 ## ORGANZIER VIEWS
-![Organizer UI Mock Ups](https://github.com/user-attachments/assets/5273c35e-17ef-47ee-ad29-ef6d1e6166b9)
-![Organizer Story Board](https://github.com/user-attachments/assets/5def4a1b-52f4-4f9d-b35f-7299cc4e2929)
+![Organizer1](https://github.com/user-attachments/assets/e75695f3-8c2d-4c80-8808-8a3486453c72)
+![Organizer2](https://github.com/user-attachments/assets/af997b72-a61d-472d-85c9-c4ecda41234c)
+![Organizer3](https://github.com/user-attachments/assets/8780fe40-2cf7-42ff-ae2b-8752137e779e)
+![Organizer-Story-Board](https://github.com/user-attachments/assets/76596d1a-df29-420c-903f-2c78c075d145)
 
 ## ENTRANT VIEWS
 ![Entrant View Mock Up](https://github.com/user-attachments/assets/d2c3efd4-0063-4d1a-9f00-4d91167f7c47)
