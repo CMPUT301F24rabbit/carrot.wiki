@@ -64,9 +64,35 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 
 ## Wednesday October 23 2024
 ### Sprint Review:
+**Members Present:**
+* James   
+* Josh   
+* Angela 
+* Hooryia  
+
 **Topics Discussed:**
+* Feedback from part 2   
+    - CRC Cards   
+        - Made a list of models, controllers, connectors, DB and activities    
+    - Other feedback points that we can easily fix.   
+* Does the app run?    
+    - YES! We can sign up a new user
+* Firebase:   
+    - How to download information    
+    - How to upload information    
+* Git hub:    
+    - How to delete (Hooryia)   
+    - Process behind merging code to main
+* UML diagram    
+    - Discovered we should re-vamp our CRC cards before we tackle this issue
 
 **Actions to Do:**
+* **Figure out uploading and downloading user information from firebase**
+* Navigability between screens for each user type.
+* CRC Card updates
+* Feedback Questions    
+    - _Some description of the backlog is needed. Like, "How a specific user story can be implemented?". Consider this line from the project part deliverables: "From the initial partial user stories into a backlog of the product's requirements."_    
+        - We want more clarification for this
 
 ### Sprints:
 **Updates:**
