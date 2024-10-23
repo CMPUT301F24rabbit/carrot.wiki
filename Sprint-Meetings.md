@@ -1,6 +1,9 @@
 # Project Part 3:
 
-## Wednesday October 16 2024   
+## Dates:
+[Wednesday October 16 2023](#wednesday
+
+## <a name="wednesday-october-16-2024"></a>   
 ### Sprint Planning Meeting
 **Topics Discussed:**
 
