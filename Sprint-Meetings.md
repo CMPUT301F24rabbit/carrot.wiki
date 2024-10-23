@@ -2,7 +2,13 @@
 
 ## Dates:
 [Wednesday October 16 2024](#wednesday-october-16-2024)
-
+[Friday October 18 2024](#friday-october-18-2024)
+[Monday October 21 2024](#monday-october-21-2024)
+[Wednesday October 23 2024](#wednesday-october-23-2024)
+[Friday October 25 2024](#friday-october-25-2024)
+[Monday October 28 2024](#monday-october-28-2024)
+[Wednesday October 30 2024](#wednesday-october-30-2024)
+[Friday November 1 2024](#friday-november-1-2024)
 
 <a name="wednesday-october-16-2024"></a>   
 ## Wednesday October 16 2024
@@ -12,8 +18,9 @@
 **Actions to Take:**
 
 ### Sprints:
-None Today.    
+None, we will meet and discuss part 3 at the meeting.    
 
+<a name="friday-october-18-2024"></a>
 ## Friday October 18 2024
 ### Sprints:
 **Updates:**
@@ -40,9 +47,10 @@ None Today.
 * Hooriya: Gonna work on the US over the weekend.
 * Vedant
 
+<a name="monday-october-21-2024"></a>
 ## Monday October 21 2024
 ### Sprints:
-**Updates:
+**Updates:**
 * Diego: worked on US 01.07.01 and US 01.01.01. I merged some code that allows us to sign up and log in users
 * Angela: I have done nothing I AM SO SORRY
 * James: Working on 03.05.01, 03.01.01, and plan to work on 01.02.01
@@ -67,6 +75,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Hooriya:  1.02.01 and 2.06.01 hopefully
 * Vedant
 
+<a name="wednesday-october-23-2024"></a>
 ## Wednesday October 23 2024
 ### Sprint Review:
 **Members Present:**
@@ -127,6 +136,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Hooriya
 * Vedant
 
+<a name="friday-october-25-2024"></a>
 ## Friday October 25 2024
 ### Updates:
 * Diego:
@@ -152,6 +162,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Hooriya
 * Vedant
 
+<a name="monday-october-28-2024"></a>
 ## Monday October 28 2024
 ### Updates:
 * Diego:
@@ -177,6 +188,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Hooriya
 * Vedant
 
+<a name="wednesday-october-30-2024"></a>
 ## Wednesday October 30 2024
 ### Updates:
 * Diego:
@@ -202,6 +214,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Hooriya
 * Vedant
 
+<a name="friday-november-1-2024"></a>
 ## Friday November 1 2024
 ### Updates:
 * Diego:
@@ -230,7 +243,11 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 ***
 
 # Project Part 4:
-## Monday November ...2024
+
+[Monday November 4 2024](#monday-november-4-2024)
+
+<a name="monday-november-4-2024"></a>
+## Monday November 4 2024
 ### Updates:
 * Diego:
 * Angela:
@@ -254,3 +271,5 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Josh:
 * Hooriya
 * Vedant
+
+<a name=""></a>
