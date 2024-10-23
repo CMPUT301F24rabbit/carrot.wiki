@@ -23,7 +23,10 @@
 * Updated backlog with assigned User Stories
 
 ## Hooriya
-*
+* Did CRC cards for Notification, CreateEventView, ParticipantHomeView 
+* Worked on entrant view of storyboard and mockup with Angie 
+* Updated Backlog for user stories US 01.04.01, US 01.04.03, US 01.06.02, US 02.01.01, US 02.06.01, US 02.07.03, US 03.03.02
+
 
 ## James
 * Did CRC Cards for ParticipantWaitListConfigurator, EditEventView, QrCodeView
