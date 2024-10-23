@@ -31,7 +31,7 @@
 
 ## Tool Practices
 
-- [ ] Add meeting information to the wiki.   
+- [x] Add meeting information to the wiki.   
 - [ ] I could not find any contribution by Hooriya. Hooriya, please send me your update and update your contribution for project part 2 on the wiki page.   
 
 -- All team members should have a similar amount of contribution to GitHub   
