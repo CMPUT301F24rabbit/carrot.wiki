@@ -13,6 +13,11 @@
 <a name="wednesday-october-16-2024"></a>   
 ## Wednesday October 16 2024
 ### Sprint Planning Meeting
+**Members Present:**
+* Angela    
+* James   
+* Diego   
+
 **Topics Discussed:**
 * Priority of tasks for checkpoint 3    
 * Firebase authentication   
@@ -117,26 +122,26 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 
 ### Sprints:
 **Updates:**
-* Diego:
+* Diego: added authentication on device feature, currently mapping it to all users. Organizer was the first one.
 * Angela: I worked on the visuals for the login screens, entrant home screen and organizer home screen.
-* James:
-* Josh:
+* James: worked on 3.05.01 (admin browse profiles), 3.02.01 (admin delete profiles) and log in feature (log in by email and password). 
+* Josh: I worked on 3.04.01(admin browse events)  and 1.01.02(entrant leave waitlist), will be creating PR this afternoon when we meet
 * Hooriya
-* Vedant
+* Vedant: Finished  US 02.06.02 just now
 
 ### Blockers:
-* Diego:
+* Diego: two midterms tomorrow. May have to arrive late to today's meeting
 * Angela: Stats midterm coming up and Lab 8 (These are minor atm)
-* James:
-* Josh:
+* James: working all weekend, so ill be sure to spend my time after to work on my user stories.
+* Josh: Catching up on recorded lectures for 2 other classes (not too much), and a separate ~3-hour commitment every evening (excluding today) until Sunday the 27th
 * Hooriya
-* Vedant
+* Vedant: Midterm tmr and Midterm Thursday
 
 ### Working On:
 * Diego:
 * Angela: The java classes for EntrantHomeView and OrganizerHomeView and more visuals for the log in stuff. WIKI AND FEEDBACK AS WELL
 * James:
-* Josh:
+* Josh:  I want to get started on 1.02.02(entrant update information) today if I can finish lab 8 early
 * Hooriya
 * Vedant
 
