@@ -92,7 +92,10 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * CRC Card updates
 * Feedback Questions    
     - _Some description of the backlog is needed. Like, "How a specific user story can be implemented?". Consider this line from the project part deliverables: "From the initial partial user stories into a backlog of the product's requirements."_    
-        - We want more clarification for this
+        - We want more clarification for this   
+* Change how we handle the backlog.   
+    - User stories seem to be confusing us
+    - Maybe divide things based on user type? That way we don't all need to be up to day on all the code.
 
 ### Sprints:
 **Updates:**
