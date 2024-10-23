@@ -26,7 +26,7 @@
 * Updated Project Backlog
 * Updated User Interface Mockup
 * Updated Storyboard Sequence
-* Sprint Planning/Reviews(Sprint-Meetings)
+* [Sprint Planning/Reviews](Sprint-Meetings)
 * Demonstration
 * Tool Use
 
