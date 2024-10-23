@@ -1,0 +1,222 @@
+# Project Part 3:
+
+## Wednesday October 16 2024   
+### Sprint Planning Meeting
+**Topics Discussed:**
+
+**Actions to Take:**
+
+### Sprints:
+None Today.    
+
+## Friday October 18 2024
+### Sprints:
+**Updates:**
+* Diego: I was working on the Authentication system, would apreciate if someone could help making a logout function   
+* Angela: Haven't done a lot tbh, super swaped with some other classes.
+* James: worked a little on unit tests yesterday
+* Josh: I haven't started working on the US yet but I plan on doing 3.04.01, 1.01.02 and hopefully 1.02.02
+* Vedant: Finished off my midterm plus lab. Selecting User stories right now and will send a new update once decided
+* Hooriya: Went over the requirements so far
+
+**Blockers:**
+* Diego: no blockers 🙂
+* Angela: 2 labs to do this weekend in addition to all the stuff for wednesday!
+* James: still unsure what these unit tests should be testing (should I be testing the getter functions for the user class or something along those lines?). Also have a midterm next wednesday
+* Josh: catching up on other classes and midterm today at 1pm
+* Hooriya: Two midterms
+* Vedant: Working on assignments from other CS classes
+
+**Working On:**
+* Diego: Ill be working on the following US for wed US 01.01.01, US 02.01.03, US 02.02.01
+* Angela: Helping James with US 03.05.01 and finishing up US.01.02.01 (optional phone numbers). And anything else the team needs for wednesday!   
+* James: US 03.05.01 with Angela, and hopefully US 03.01.01 
+* Josh:
+* Hooriya: Gonna work on the US over the weekend.
+* Vedant
+
+## Monday October 21 2024
+### Sprints:
+**Updates:
+* Diego: worked on US 01.07.01 and US 01.01.01. I merged some code that allows us to sign up and log in users
+* Angela: I have done nothing I AM SO SORRY
+* James: Working on 03.05.01, 03.01.01, and plan to work on 01.02.01
+* Josh: I will be working on finishing the US mostly on wednesday
+* Hooriya: Self assigned to 1.02.01
+* Vedant: Working on US 02.06.02, US 01.05.02, US 02.04.02.
+
+**Blockers:**
+* Diego: two midterms on Thursday
+* Angela: 2 labs due tomorrow with 1 needing me to catch up on 5 hrs of lectures. Bilbo has a vet appointment today as well. Please send him good vibes.
+* James: midterm wednesday
+* Josh: Have to take care of grandparents visiting since the weekend, and finishing up assignments for other classes
+* Hooriya
+* Vedant: Major assignment due Wednesday plus a lab. Then have 2 more midterms
+
+**Working On:**
+* Diego: I will continue working on the US today, I hope to get these two merged today.
+here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/commit/0a9a7e9eeb812d7dfb7dcc06155e6807c90bf2ac
+* Angela: EVERYTHING I SAID I WOULD I PROMISE ILL GET TO IT!!!!!!
+* James: planning on finishing 03.05.01 by wednesday.
+* Josh: I planned to do 3.04.01 and 1.01.02 but they are both medium risk level so I was thinking of prioritizing 1.02.02 instead
+* Hooriya:  1.02.01 and 2.06.01 hopefully
+* Vedant
+
+## Wednesday October 23 2024
+### Sprint Review:
+**Topics Discussed:**
+
+**Actions to Do:**
+
+### Sprints:
+**Updates:**
+* Diego:
+* Angela: I worked on the visuals for the login screens, entrant home screen and organizer home screen.
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela: Stats midterm coming up and Lab 8 (These are minor atm)
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela: The java classes for EntrantHomeView and OrganizerHomeView and more visuals for the log in stuff. WIKI AND FEEDBACK AS WELL
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+## Friday October 25 2024
+### Updates:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+## Monday October 28 2024
+### Updates:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+## Wednesday October 30 2024
+### Updates:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+## Friday November 1 2024
+### Updates:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+***
+
+# Project Part 4:
+## Monday November ...2024
+### Updates:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
