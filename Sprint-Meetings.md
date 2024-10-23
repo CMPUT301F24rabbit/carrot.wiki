@@ -14,11 +14,15 @@
 ## Wednesday October 16 2024
 ### Sprint Planning Meeting
 **Topics Discussed:**
+* Priority of tasks for checkpoint 3    
+* Firebase authentication   
 
-**Actions to Take:**
+**Actions to Take:**  
+* Get firebase set up   
+* Have everyone take 2-3 user stories to work on for next week    
 
 ### Sprints:
-None, we will meet and discuss part 3 at the meeting.    
+None, we will meet and discuss part 3 when we meet(4:00PM at lab room)    
 
 <a name="friday-october-18-2024"></a>
 ## Friday October 18 2024
