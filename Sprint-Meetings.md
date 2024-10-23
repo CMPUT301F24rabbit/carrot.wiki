@@ -1,14 +1,14 @@
 # Project Part 3:
 
 ## Dates:
-[Wednesday October 16 2024](#wednesday-october-16-2024)
-[Friday October 18 2024](#friday-october-18-2024)
-[Monday October 21 2024](#monday-october-21-2024)
-[Wednesday October 23 2024](#wednesday-october-23-2024)
-[Friday October 25 2024](#friday-october-25-2024)
-[Monday October 28 2024](#monday-october-28-2024)
-[Wednesday October 30 2024](#wednesday-october-30-2024)
-[Friday November 1 2024](#friday-november-1-2024)
+[Wednesday October 16 2024](#wednesday-october-16-2024)            
+[Friday October 18 2024](#friday-october-18-2024)       
+[Monday October 21 2024](#monday-october-21-2024)         
+[Wednesday October 23 2024](#wednesday-october-23-2024)      
+[Friday October 25 2024](#friday-october-25-2024)       
+[Monday October 28 2024](#monday-october-28-2024)          
+[Wednesday October 30 2024](#wednesday-october-30-2024)       
+[Friday November 1 2024](#friday-november-1-2024)      
 
 <a name="wednesday-october-16-2024"></a>   
 ## Wednesday October 16 2024
