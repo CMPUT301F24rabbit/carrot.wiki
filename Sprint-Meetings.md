@@ -29,7 +29,7 @@
 * Get firebase set up   
 * Have everyone take 2-3 user stories to work on for next week    
 
-### Sprints:
+### Standups:
 None, we will meet and discuss part 3 when we meet(4:00PM at lab room)    
 
 <a name="friday-october-18-2024"></a>
@@ -61,7 +61,7 @@ None, we will meet and discuss part 3 when we meet(4:00PM at lab room)
 
 <a name="monday-october-21-2024"></a>
 ## Monday October 21 2024
-### Sprints:
+### Standups:
 **Updates:**
 * Diego: worked on US 01.07.01 and US 01.01.01. I merged some code that allows us to sign up and log in users
 * Angela: I have done nothing I AM SO SORRY
@@ -123,7 +123,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
     - User stories seem to be confusing us
     - Maybe divide things based on user type? That way we don't all need to be up to day on all the code.
 
-### Sprints:
+### Standups:
 **Updates:**
 * Diego: added authentication on device feature, currently mapping it to all users. Organizer was the first one.
 * Angela: I worked on the visuals for the login screens, entrant home screen and organizer home screen.
@@ -230,6 +230,7 @@ To Do:
     - Pictures are broken therefore constrains for everything also seems broken
 * Views should be split up into Organizer, admin and entrant
 
+## Standups:
 ### Updates:
 * Diego:
 * Angela: I finally merged my stuff haha. I did some prep work for the UML stuff we need. I put it under CRC Revised in the wiki.
@@ -308,6 +309,15 @@ To Do:
 
 <a name="wednesday-november-6-2024"></a>
 ## Wednesday November 6 2024
+## Meeting:         
+**Team Members Present:**        
+
+**Topics Discussed:**     
+
+**To Do:**    
+
+     
+## Standups:
 ### Updates:
 * Diego:
 * Angela:
