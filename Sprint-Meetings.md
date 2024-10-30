@@ -149,53 +149,53 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 ## Friday October 25 2024
 ### Updates:
 * Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
+* Angela: Worked on the wiki and new versions of the crc cards, which will be handy for the uml diagram
+* James:  worked on method for getting all users from firebase and displaying them on adminAllUsersActivity (US 03.05.01)
+* Josh: have not worked on a lot since wednesday, but I plan to finish US 1.02.02 (entrant updating personal information) and figure stuff out in firebase
+* Hooriya: Nothing much
 * Vedant
 
 ### Blockers:
-* Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
+* Diego: I was blocked all of wed and yesterday due to midterms I had.
+* Angela: My dog is really sick, he needs to go out every 45 to an hour and having a lot of issues. It's been hard to get into anything because of it.
+* James: working all weekend
+* Josh: still busy in the evenings till Sunday and I just found out that I have a midterm on Monday so I'm cramming to study for that now and probably over the weekend
+* Hooriya: i had 2 midterms and I still have one today
 * Vedant
 
 ### Working On:
-* Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
+* Diego: I will work on changing the user authentication from email password to device Id authentication. I will add functionalities for the waitlist to add users and add all the necessary testing.
+* Angela: I will continue to work on the CRC card/uml stuff and the home views for entrant and organizer.
+* James: Browsing and deleting events from admin.
+* Josh: Figuring out firebase stuff with US 1.02.02 (entrant updating personal information) and maybe start on 2.01.03 (organizer- create and manage facility profile) with vedant and diego next week
+* Hooriya: I'm gonna work on user profile and organizer waitlist views
 * Vedant
 
 <a name="monday-october-28-2024"></a>
 ## Monday October 28 2024
 ### Updates:
-* Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
-* Vedant
+* Diego: Worked on fixing the user authentication to meet project requirements. Added edit user and delete user methods.
+* Angela:  I've got things for the EntrantHomeViews but I can't seem to merge it without any conflicts, or without changing 34 other files.
+* James: merged code which allows admin to view all users in a list, finishing up viewing individual profiles and deleting profiles (03.05.01 and 03.02.01 respectively)
+* Josh: wrote some code for editing user info (1.02.02)
+* Hooriya: I did the UI and testing for the users profile information view. I need some help with firebase stuff to ensure the user information being entered is getting stored. Same with test cases.
+* Vedant: Working on US 01.05.02 right now.
 
 ### Blockers:
-* Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
-* Vedant
+* Diego: Midterm on Friday
+* Angela: Git, and statistics
+* James: not at the moment!
+* Josh: midterm today and getting ready for another one next week (i think last one before end of term)
+* Hooriya: Nothing 
+* Vedant: Little bit behind due to cultural events going on + assignments.
 
 ### Working On:
-* Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
-* Vedant
+* Diego: Adding users to wait list, and adding testing
+* Angela: Trying to fix my git commit
+* James: refining profile details, adding testing.
+* Josh: implement user info with firebase + updating information
+* Hooriya: Finishing this up completely (using firebase) and starting on organizer waitlist view.
+* Vedant: Going to work on the UI for the US I already finished
 
 <a name="wednesday-october-30-2024"></a>
 ## Wednesday October 30 2024
@@ -206,6 +206,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * James
 * Josh
 * Angela
+* Vedant
 
 Topics Discussed:
 * In person updates and little demos
@@ -228,25 +229,25 @@ To Do:
 
 ### Updates:
 * Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
+* Angela: I finally merged my stuff haha. I did some prep work for the UML stuff we need. I put it under CRC Revised in the wiki.
+* James: worked on UI tests and unit tests for admin viewing profiles
+* Josh: 1.02.02 is done (updating entrant info), fixing up entrant leaving waitlist.
+* Hooriya: fixing up the profile view and connecting to firebase. Finalizing UI
 * Vedant
 
 ### Blockers:
 * Diego:
-* Angela:
-* James:
-* Josh:
+* Angela: Stat Midterm on Saturday :C I also could use some 1on1 time with someone who can show me how they are retrieving things from firebase. I also want to discuss how our lists? Data? Is gonna be set up. 
+* James: having a little trouble writing tests for firebase, i think it has something to do with using mockito but not sure
+* Josh: Midterm next week, trying to work with firebase stuff
 * Hooriya
 * Vedant
 
 ### Working On:
 * Diego:
-* Angela:
-* James:
-* Josh:
+* Angela: I want to get the basics  of EntrantHomeView working, so I'll need to set up an EventArrayAdapter, add some things to the Event Model, and some other things I am sure.
+* James: finishing up all tests, and starting on admin event views
+* Josh: implementing firebase for updating data and some testing
 * Hooriya
 * Vedant
 
