@@ -20,7 +20,7 @@
 | US 03.05.01 | Admin can browse profiles | 2 | N |
 | US 03.07.01 | Admin can remove facilities that violate policy | 2 | N |
 
-**Total Story Points: 54**           
+**Total Story Points: 45**           
 
 ***
 
