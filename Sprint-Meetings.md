@@ -8,7 +8,10 @@
 [Friday October 25 2024](#friday-october-25-2024)       
 [Monday October 28 2024](#monday-october-28-2024)          
 [Wednesday October 30 2024](#wednesday-october-30-2024)       
-[Friday November 1 2024](#friday-november-1-2024)      
+[Friday November 1 2024](#friday-november-1-2024)        
+[Monday November 4 2024](#monday-november-4-2024)   
+[Wednesday November 6 2024](#wednesday-november-6-2024)    
+[Friday November 8 2024](#friday-november-8-2024)          
 
 <a name="wednesday-october-16-2024"></a>   
 ## Wednesday October 16 2024
@@ -277,14 +280,92 @@ To Do:
 * Hooriya
 * Vedant
 
+<a name="monday-november-4-2024"></a>
+## Monday November 4 2024
+### Updates:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+<a name="wednesday-november-6-2024"></a>
+## Wednesday November 6 2024
+### Updates:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+<a name="friday-november-8-2024"></a>
+## Friday November 8 2024
+### Updates:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Blockers:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
+### Working On:
+* Diego:
+* Angela:
+* James:
+* Josh:
+* Hooriya
+* Vedant
+
 ***
 
 # Project Part 4:
 
-[Monday November 4 2024](#monday-november-4-2024)
+[Monday November 11 2024](#monday-november-11-2024)
 
-<a name="monday-november-4-2024"></a>
-## Monday November 4 2024
+<a name="monday-november-11-2024"></a>
+## Monday November 11 2024
 ### Updates:
 * Diego:
 * Angela:
