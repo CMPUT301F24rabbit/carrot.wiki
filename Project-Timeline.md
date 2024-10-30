@@ -8,7 +8,6 @@
 | US 01.07.01 | Entrant device authentication | 3 | Y |
 | US 02.01.03 | Organizer create/manage facility profile | 5 | N |
 | US 02.02.01 | Organizer view event joined waiting list | 2 | N |
-
 | US 02.03.01 | Organizer limit entrants who can join wait list | 2 | N |
 | US 02.05.02 | Organizer tell system to draw lottery | 2 | N |
 | US 02.05.03 | Organizer tell system to draw replacement lottery | 2 | N |
