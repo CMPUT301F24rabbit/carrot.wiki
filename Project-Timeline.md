@@ -15,9 +15,9 @@
 | US 02.06.02 | Organizer view canceled entrants | 2 | N |
 | US 02.06.03 | Organizer view final list of entrants | 2 | N |
 | US 03.01.01 | Admin can remove events | 5 | N |
-| US 03.02.01 | Admin can remove profiles | 4 | N |
+| US 03.02.01 | Admin can remove profiles | 4 | Y |
 | US 03.04.01 | Admin can browse events | 2 | N |
-| US 03.05.01 | Admin can browse profiles | 2 | N |
+| US 03.05.01 | Admin can browse profiles | 2 | Y |
 | US 03.07.01 | Admin can remove facilities that violate policy | 2 | N |
 
 **Total Story Points: 45**           
