@@ -199,6 +199,33 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 
 <a name="wednesday-october-30-2024"></a>
 ## Wednesday October 30 2024
+### Meeting:
+**Team Members Present:**
+* Diego
+* Hooriya
+* James
+* Josh
+* Angela
+
+Topics Discussed:
+* In person updates and little demos
+* User authentication has been completed
+* What do we want completed for part 3 submission
+    - Profiles/Users, Authentication, Lists was goal
+    - Reviewed US we want completed for next iteration
+    - Revised/Organized the backlog
+* Testing flow of UI
+
+To Do:
+* UML
+* User stories in the timeline for part 3
+* Update Figma
+* Update Storyboard
+* UI testing:
+    - Sign in takes us to the sign in page
+    - Pictures are broken therefore constrains for everything also seems broken
+* Views should be split up into Organizer, admin and entrant
+
 ### Updates:
 * Diego:
 * Angela:
