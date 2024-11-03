@@ -11,8 +11,8 @@
 
 ## User Interface Mockup and Storyboard 
 
-- [ ] User ID and password are not needed, Remove the mockups and storyboard related to that.    
-- [ ] Admin role can not be selected from the app. It should be selected from the Firebase database.    
+- [x] User ID and password are not needed, Remove the mockups and storyboard related to that.    
+- [x] Admin role can not be selected from the app. It should be selected from the Firebase database.    
 - [ ] [Optional] You can add offline behavior in the storyboard. If there is no internet connection, how do you show the problem to a user?   
 
 -- Detailed UI mockups and labeled elements on UI mockups   
