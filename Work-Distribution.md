@@ -53,6 +53,7 @@
 ## James
 * Worked on US 03.05.01 (Admin browsing all profiles) and US 03.02.01 (Admin can delete profiles)
 * Wrote tests for above user stories (UI and Unit tests).
+* addressed feedback related to UI Mockup and Storyboard.
 ***
 
 # Part 4
