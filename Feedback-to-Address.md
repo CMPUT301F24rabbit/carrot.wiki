@@ -22,7 +22,7 @@
 
 ## Object-Oriented Analysis
 
-- [ ] EventManagerView and similar entities are used as collaborators and they should be included as separate cards/classes.   
+- [x] EventManagerView and similar entities are used as collaborators and they should be included as separate cards/classes. _(Don't need to update CRC Cards)_        
 - [x] There should be model classes like "User" or "Event".    
 - [ ] Most of the cards/classes are related to view. For project part 3, add model, view, and controller classes to the UML.    
 
