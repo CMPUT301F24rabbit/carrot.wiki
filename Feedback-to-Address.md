@@ -23,7 +23,7 @@
 ## Object-Oriented Analysis
 
 - [ ] EventManagerView and similar entities are used as collaborators and they should be included as separate cards/classes.   
-- [ ] There should be model classes like "User" or "Event".    
+- [x] There should be model classes like "User" or "Event".    
 - [ ] Most of the cards/classes are related to view. For project part 3, add model, view, and controller classes to the UML.    
 
 -- Clear, readable, consistent,and organized   
@@ -32,7 +32,7 @@
 ## Tool Practices
 
 - [x] Add meeting information to the wiki.   
-- [ ] I could not find any contribution by Hooriya. Hooriya, please send me your update and update your contribution for project part 2 on the wiki page.   
+- [x] I could not find any contribution by Hooriya. Hooriya, please send me your update and update your contribution for project part 2 on the wiki page.   
 
 -- All team members should have a similar amount of contribution to GitHub   
 
