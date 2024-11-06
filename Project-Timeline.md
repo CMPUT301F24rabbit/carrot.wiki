@@ -2,7 +2,7 @@
 | User Story ID | Summary     | Story Points | Completed? |
 |-------------  |-------------|--------------|------------|
 | US 01.01.01 | **Entrant join specific event waitlist** | 2 | N |
-| US 01.01.02 | **Entrant leave specific event waitlist** | 2 | N |
+| US 01.01.02 | **Entrant leave specific event waitlist** | 2 | Y |
 | US 01.02.01 | Entrant provide personal information | 2 | Y |
 | US 01.02.02 | **Entrant update personal information** | 2 | N |
 | US 01.04.03 | **_Entrant opt out of receiving notifications from organizers and admins_** | 2 | N |
@@ -22,7 +22,7 @@
 | US 02.07.02 | Organizer send notification to **select** entrants | 2 | N |
 | US 03.01.01 | Admin can remove events | 5 | Y |
 | US 03.02.01 | Admin can remove profiles | 4 | Y |
-| US 03.04.01 | Admin can browse events | 2 | y |
+| US 03.04.01 | Admin can browse events | 2 | Y |
 | US 03.05.01 | Admin can browse profiles | 2 | Y |
 | US 03.07.01 | **Admin can remove facilities that violate policy** | 2 | N |
 
