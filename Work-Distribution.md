@@ -42,7 +42,22 @@
 *
 
 ## Angela
-*
+* Set up and started working on the UML diagram    
+* I have helped worked on US 02.06.01, 02.06.02, 02.06.03, 02.02.01, 01.01.01, 01.01.02, 01.02.02, 01.06.01    
+* I made homepage view for entrant   
+    - UI elements for this (Displaying upcoming events and waitlisted events)   
+    - Sending Entrant to their profile    
+    - Sending Entrants to their waitlisted events    
+* I made homepage view for Organizer (Manage profile button, create event button, recycler view for all events tied to Organizer)    
+    - UI elements    
+    - Made EventArrayAdapter    
+    - Made EventRecyclerAdapter    
+    - Display all events organizer has tied to them  
+    - Organizer can click on an event in the recycler view and go to the event details page       
+* Fleshed out the EventDetailsView java and xml to display the event (Posterholder image, title, location, date, time, details)      
+    - User can edit/delete/generate lists       
+    - when generating lists the user can choose between canceled/waitliste/accepted           
+* Continue work on wiki as needed   
 
 ## Josh
 *
