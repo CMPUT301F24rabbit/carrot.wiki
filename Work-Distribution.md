@@ -51,7 +51,13 @@
 * Continuously participated in pull requests and design reviews
 
 ## Vedant
-*
+*US 02.01.03
+*US 02.06.02
+*Created new classes for Facilty profiles to be used throughout the project
+*Implmented firebase Methods for organizers and Facility Profiles
+*Updated Figma with new user stories and storyboard sequences
+*Made edits to Storyboard and UI from recommended changes
+*Worked on UML
 
 ## Angela
 * Set up and started working on the UML diagram    
