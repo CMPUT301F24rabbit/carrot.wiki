@@ -55,7 +55,17 @@
 
 ## Angela
 * Set up and started working on the UML diagram    
-* I have helped worked on US 02.06.01, 02.06.02, 02.06.03, 02.02.01, 01.01.01, 01.01.02, 01.02.02, 01.06.01    
+* I have helped worked on US:
+    - 01.01.01   
+    - 01.01.02   
+    - 01.02.02   
+    - 01.04.03   
+    - 02.02.01   
+    - 02.02.05   
+    - 02.02.03   
+    - 02.06.01   
+    - 02.06.02   
+    - 02.06.03       
 * I made homepage view for entrant   
     - UI elements for this (Displaying upcoming events and waitlisted events)   
     - Sending Entrant to their profile    
@@ -68,8 +78,11 @@
     - Organizer can click on an event in the recycler view and go to the event details page       
 * Fleshed out the EventDetailsView java and xml to display the event (Posterholder image, title, location, date, time, details)      
     - User can edit/delete/generate lists       
-    - when generating lists the user can choose between canceled/waitliste/accepted           
+    - when generating lists the user can choose between canceled/waitliste/accepted   
+* EntrantEditUserDetails was not showing up correctly so I made it reflect the Entrants details. I additionally added some toggle buttons for notifications.        
 * Continue work on wiki as needed   
+* Fixed some bugs with the EntrantHomeView due to waitlist implementation.
+* Worked on creating and switching everything over to use generic FirestoreCallback because it was giving me issues when I was trying to implement the lottery system.   
 
 ## Josh
 *
