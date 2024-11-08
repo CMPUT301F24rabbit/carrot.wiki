@@ -96,7 +96,17 @@
 * Worked on creating and switching everything over to use generic FirestoreCallback because it was giving me issues when I was trying to implement the lottery system.   
 
 ## Josh
-*
+* Worked on the UML diagram (all the view classes)
+* Worked and helped on assigned user stories from backlog making the necessary classes and .xml files
+    - US 01.01.02 
+    - US 01.02.02 
+    - US 01.08.01
+    - US 02.01.03
+    - US 02.07.01
+    - US 03.04.01 
+* Made UI and Unit tests for user stories 
+* Implemented firebase methods for entrant leaving waitlists, and admin deleting events
+* Also implemented views to pull from firebase for browsing events and see event details
 
 ## Hooriya
 *
