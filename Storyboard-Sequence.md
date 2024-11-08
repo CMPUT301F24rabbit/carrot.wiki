@@ -4,7 +4,7 @@
 ![Admin-Storyboard](https://github.com/user-attachments/assets/45d6feb0-c355-4149-b8f0-3468989cd017)   
 
 ## Entrant
-![Entrant-Storyboard](https://github.com/user-attachments/assets/cc9176ec-b8f7-46ef-a139-b5c0d0efcc93)
+![Entrant-Storyboard](https://github.com/user-attachments/assets/61406c44-59d4-47b8-be47-f537bb5e1930)
 
 
 ## Organizer
