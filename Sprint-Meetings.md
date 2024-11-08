@@ -57,7 +57,7 @@ None, we will meet and discuss part 3 when we meet(4:00PM at lab room)
 * James: US 03.05.01 with Angela, and hopefully US 03.01.01 
 * Josh:
 * Hooriya: Gonna work on the US over the weekend.
-* Vedant
+* Vedant: US 01.05.02, US 02.06.02, US 02.04.02
 
 <a name="monday-october-21-2024"></a>
 ## Monday October 21 2024
@@ -85,7 +85,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * James: planning on finishing 03.05.01 by wednesday.
 * Josh: I planned to do 3.04.01 and 1.01.02 but they are both medium risk level so I was thinking of prioritizing 1.02.02 instead
 * Hooriya:  1.02.01 and 2.06.01 hopefully
-* Vedant
+* Vedant: working on US 02.01.03
 
 <a name="wednesday-october-23-2024"></a>
 ## Wednesday October 23 2024
@@ -156,7 +156,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * James:  worked on method for getting all users from firebase and displaying them on adminAllUsersActivity (US 03.05.01)
 * Josh: have not worked on a lot since wednesday, but I plan to finish US 1.02.02 (entrant updating personal information) and figure stuff out in firebase
 * Hooriya: Updated CRC cards and backlog, trying to set up waitlist controller and model.
-* Vedant
+* Vedant: Assigned myself to more US since I finished my urgent ones
 
 ### Blockers:
 * Diego: I was blocked all of wed and yesterday due to midterms I had.
@@ -172,7 +172,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * James: Browsing and deleting events from admin.
 * Josh: Figuring out firebase stuff with US 1.02.02 (entrant updating personal information) and maybe start on 2.01.03 (organizer- create and manage facility profile) with vedant and diego next week
 * Hooriya: I'm gonna work on user profile and organizer waitlist views.
-* Vedant
+* Vedant: Assigned myself to more US since I finished my urgent ones
 
 <a name="monday-october-28-2024"></a>
 ## Monday October 28 2024
@@ -254,7 +254,8 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * James: finishing up all tests, and starting on admin event views
 * Josh: implementing firebase for updating data and some testing
 * Hooriya: Finishing up all the waitlist set up so its visible to organizer. 
-* Vedant
+* Vedant: US 03.07.01
+
 
 <a name="friday-november-1-2024"></a>
 ## Friday November 1 2024
@@ -293,7 +294,7 @@ Also created a PR for this^
 * James: addressed ta feedback for ui mockups, worked a little on uml, added add and delete event methods to event repository, did US 03.01.01 (admin deletes events)    
 * Josh: worked on firebase for getting event details and leaving waitlist. added view for viewing event details and organizer managing facility profile    
 * Hooriya: worked on user creating new event, (02.01.01) and making the lottery system functional for users, the waitlist views, fixed event creation bugs and adding the limits for event creation.    
-* Vedant:    
+* Vedant: Updating Figma to match new US and new storyboard   
 
 **Blockers: **  
 * Diego:    
