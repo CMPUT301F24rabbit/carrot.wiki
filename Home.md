@@ -23,7 +23,7 @@
 * Code Documentation
 * [Java Doc](Java-Doc)
 * [UML Class Diagram](UML-Class-Diagram)
-* Updated Project Backlog
+* Updated Project Backlog(https://github.com/orgs/CMPUT301F24rabbit/projects/1/views/1)
 * [Updated User Interface Mockup](User-Interface-Mockup)
 * [Updated Storyboard Sequence](Storyboard-Sequence)
 * [Sprint Planning/Reviews](Sprint-Meetings)
