@@ -16,6 +16,8 @@
 ![Entrant-Views1](https://github.com/user-attachments/assets/b23061a8-c844-492e-800c-2d796e65be1d)
 ![Entrant-Views2](https://github.com/user-attachments/assets/26e5b4ad-aca2-47cf-94b4-3ebf8a9b690e)
 ![Entrant-Views3](https://github.com/user-attachments/assets/6c804103-aabe-49b0-954f-185e105c7e6e)
+![Entrant-Views4](https://github.com/user-attachments/assets/9d5e2334-a338-450f-892f-232d254660ad)
+
 
 ## LOG IN/SIGN UP VIEWS
 ![Login-Sign-Up-Views](https://github.com/user-attachments/assets/3e6dc1ae-074d-4d1c-85f0-c976742ae098)
