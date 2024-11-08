@@ -45,6 +45,8 @@
 * US 02.02.03
 * US 02.08.01
 * Created the models and controllers for User, Event, Notification, and Waitlist
+* Created the models and controllers for User, Event, Notification, and Waitlist
+* Wrote classes for updating the following tables in firebase: user table, notification table, waitlist table, and event table
 * Helped with the UML
 * Continuously participated in pull requests and design reviews
 
