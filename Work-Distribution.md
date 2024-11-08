@@ -58,6 +58,11 @@
 * Updated Figma with new user stories and storyboard sequences
 * Made edits to Storyboard and UI from recommended changes
 * Worked on UML
+* In progress:
+   - US 01.05.02
+   - US 03.07.01
+
+
 
 ## Angela
 * Set up and started working on the UML diagram    
