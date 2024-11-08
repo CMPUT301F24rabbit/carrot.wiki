@@ -1,30 +1,30 @@
 # Planned to Release for Part 3    
 | User Story ID | Summary     | Story Points | Completed? |
 |-------------  |-------------|--------------|------------|
-| US 01.01.01 | **Entrant join specific event waitlist** | 2 | N |
-| US 01.01.02 | **Entrant leave specific event waitlist** | 2 | Y |
+| US 01.01.01 | Entrant join specific event waitlist | 2 | N |
+| US 01.01.02 | Entrant leave specific event waitlist | 2 | Y |
 | US 01.02.01 | Entrant provide personal information | 2 | Y |
-| US 01.02.02 | **Entrant update personal information** | 2 | N |
-| US 01.04.03 | **_Entrant opt out of receiving notifications from organizers and admins_** | 2 | N |
+| US 01.02.02 | Entrant update personal information | 2 | N |
+| US 01.04.03 | Entrant opt out of receiving notifications from organizers and admin | 2 | N |
 | US 01.04.01 | Entrant receive notification when chosen | 3 | N |
 | US 01.04.02 | Entrant receive notification when not chosen | 3 | N |
-| US 01.05.01 | _**Entrant extra chance to be chosen **_| 2 | N |
+| US 01.05.01 | Entrant extra chance to be chosen | 2 | N |
 | US 01.05.03 | Entrant can decline when chosen | 2 | N |
 | US 01.07.01 | Entrant device authentication | 3 | Y |
-| US 02.01.03 | **Organizer create/manage facility profile** | 5 | N |
-| US 02.02.01 | **Organizer view event joined waiting list** | 2 | N |
-| US 02.03.01 | **Organizer limit entrants who can join wait list** | 2 | N |
-| US 02.05.02 | **Organizer tell system to draw lottery** | 2 | N |
-| US 02.05.03 | **Organizer tell system to draw replacement lottery** | 2 | N |
-| US 02.06.01 | **Organizer view chosen entrants** | 2 | N |
-| US 02.06.02 | **Organizer view canceled entrants** | 2 | N |
-| US 02.06.03 | **Organizer view final list of entrants** | 2 | N |
-| US 02.07.02 | Organizer send notification to **select** entrants | 2 | N |
+| US 02.01.03 | Organizer create/manage facility profile | 5 | N |
+| US 02.02.01 | Organizer view event joined waiting list | 2 | N |
+| US 02.03.01 | Organizer limit entrants who can join wait list | 2 | Y |
+| US 02.05.02 | Organizer tell system to draw lottery | 2 | N |
+| US 02.05.03 | Organizer tell system to draw replacement lottery | 2 | N |
+| US 02.06.01 | Organizer view chosen entrants | 2 | N |
+| US 02.06.02 | Organizer view canceled entrants | 2 | N |
+| US 02.06.03 | Organizer view final list of entrants | 2 | N |
+| US 02.07.02 | Organizer send notification to select entrants | 2 | N |
 | US 03.01.01 | Admin can remove events | 5 | Y |
 | US 03.02.01 | Admin can remove profiles | 4 | Y |
 | US 03.04.01 | Admin can browse events | 2 | Y |
 | US 03.05.01 | Admin can browse profiles | 2 | Y |
-| US 03.07.01 | **Admin can remove facilities that violate policy** | 2 | N |
+| US 03.07.01 | Admin can remove facilities that violate policy | 2 | N |
 
 **Total Story Points: 47**           
 
