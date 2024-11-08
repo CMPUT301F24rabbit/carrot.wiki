@@ -11,6 +11,7 @@
 | US 01.05.01 | Entrant extra chance to be chosen | 2 | N |
 | US 01.05.03 | Entrant can decline when chosen | 2 | Y |
 | US 01.07.01 | Entrant device authentication | 3 | Y |
+| US 01.08.01 | Entrant warned before joining waitlist with geolocation on | 2 | Y |
 | US 02.02.01 | Organizer view event joined waiting list | 2 | Y |
 | US 02.02.03 | Organizer enable/disable geolocation for event | 2 | Y |
 | US 02.03.01 | Organizer limit entrants who can join wait list | 2 | Y |
@@ -28,7 +29,8 @@
 | US 03.04.01 | Admin can browse events | 2 | Y |
 | US 03.05.01 | Admin can browse profiles | 2 | Y |
 
-**Total Story Points: 65**           
+**Total Story Points: 67**   
+**Total Completed Points: 61**           
 ***
 
 # Planned to Release for Part 4
@@ -40,7 +42,6 @@
 | US 01.05.02 | Entrant given option to make account when chosen | 2 | N |
 | US 01.06.01 | Entrant view event details via QR Code | 5 | N |
 | US 01.06.02 | Entrant sign up to event via QR Code | 1 | N |
-| US 01.08.01 | Entrant warned before joining waitlist with geolocation on | 2 | N |
 | US 02.01.01 | Organizer create unique QR code when creating event | 2 | N |
 | US 02.01.02 | Organizer store hash data of generated QR Code | 3 | N |
 | US 02.01.03 | Organizer create/manage facility profile | 5 | N |
@@ -53,4 +54,4 @@
 | US 03.06.01 | Admin can browse images | 2 | N |
 | US 03.07.01 | Admin can remove facilities that violate policy | 2 | N |
 
-**Total Story Points: 50**          
+**Total Story Points: 48**          
