@@ -16,10 +16,10 @@
 | US 02.03.01 | Organizer limit entrants who can join wait list | 2 | Y |
 | US 02.05.02 | Organizer tell system to draw lottery | 2 | N |
 | US 02.05.03 | Organizer tell system to draw replacement lottery | 2 | N |
-| US 02.06.01 | Organizer view chosen entrants | 2 | N |
-| US 02.06.02 | Organizer view canceled entrants | 2 | N |
-| US 02.06.03 | Organizer view final list of entrants | 2 | N |
-| US 02.07.02 | Organizer send notification to select entrants | 2 | N |
+| US 02.06.01 | Organizer view chosen entrants | 2 | Y |
+| US 02.06.02 | Organizer view canceled entrants | 2 | Y |
+| US 02.06.03 | Organizer view final list of entrants | 2 | Y |
+| US 02.07.02 | Organizer send notification to select entrants | 2 | Y |
 | US 03.01.01 | Admin can remove events | 5 | Y |
 | US 03.02.01 | Admin can remove profiles | 4 | Y |
 | US 03.04.01 | Admin can browse events | 2 | Y |
