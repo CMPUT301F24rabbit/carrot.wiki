@@ -21,7 +21,7 @@
 * [Addressing Feedback](Feedback-to-Address)
 * Code Base of Prototype
 * Code Documentation
-* Test Cases
+* [Java Doc](Java-Doc)
 * [UML Class Diagram](UML-Class-Diagram)
 * Updated Project Backlog
 * [Updated User Interface Mockup](User-Interface-Mockup)
