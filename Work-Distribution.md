@@ -36,7 +36,17 @@
 ***
 # Part 3
 ## Diego
-*
+* Worked on and completed the following US
+* US 01.05.03 
+* US 01.02.03
+* US 01.01.01
+* US 02.03.01
+* US 01.02.01
+* US 02.02.03
+* US 02.08.01
+* Created the models and controllers for User, Event, Notification, and Waitlist
+* Helped with the UML
+* Continuously participated in pull requests and design reviews
 
 ## Vedant
 *
