@@ -19,7 +19,7 @@
 
 ## Project Part 3 Deliverables
 * [Addressing Feedback](Feedback-to-Address)
-* [Code Base of Prototype](https://github.com/CMPUT301F24rabbit/carrot.git)
+* [Code Base of Prototype](https://github.com/CMPUT301F24rabbit/carrot/part3)
 * Code Documentation
 * [Java Doc](Java-Doc)
 * [UML Class Diagram](UML-Class-Diagram)
