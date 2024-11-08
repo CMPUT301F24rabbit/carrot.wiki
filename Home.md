@@ -22,7 +22,7 @@
 * Code Base of Prototype
 * Code Documentation
 * Test Cases
-* UML Class Diagram
+* [UML Class Diagram](UML-Class-Diagram)
 * Updated Project Backlog
 * Updated User Interface Mockup
 * Updated Storyboard Sequence
