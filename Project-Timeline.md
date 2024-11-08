@@ -9,7 +9,7 @@
 | US 01.04.01 | Entrant receive notification when chosen | 3 | Y |
 | US 01.04.02 | Entrant receive notification when not chosen | 3 | Y |
 | US 01.05.01 | Entrant extra chance to be chosen | 2 | N |
-| US 01.05.03 | Entrant can decline when chosen | 2 | N |
+| US 01.05.03 | Entrant can decline when chosen | 2 | Y |
 | US 01.07.01 | Entrant device authentication | 3 | Y |
 | US 02.02.01 | Organizer view event joined waiting list | 2 | Y |
 | US 02.02.03 | Organizer enable/disable geolocation for event | 2 | Y |
