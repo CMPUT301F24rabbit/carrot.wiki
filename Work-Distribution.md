@@ -66,9 +66,18 @@
 *
 
 ## James
-* Worked on US 03.05.01 (Admin browsing all profiles) and US 03.02.01 (Admin can delete profiles)
+* Worked on following user stories:
+    - US 03.05.01 (Admin browsing all profiles) 
+    - US 03.02.01 (Admin can delete profiles)
+    - US 02.06.01 (Organizer can view their event's joined waitlist)
+    - US 03.01.01 (Admin can delete events and their corresponding waitlists)
+* Helped with the following user stories:
+    - US 02.07.01 (Organizer send notifications to all entrants)
+    - US 02.07.02 (Organizer send notification to select entrants)
+    - US 02.07.03 (Organizer send notification to canceled entrants)
 * Wrote tests for above user stories (UI and Unit tests).
 * addressed feedback related to UI Mockup and Storyboard.
+* updated UI mockup for US 01.08.01
 ***
 
 # Part 4
