@@ -24,8 +24,8 @@
 * Test Cases
 * [UML Class Diagram](UML-Class-Diagram)
 * Updated Project Backlog
-* Updated User Interface Mockup
-* Updated Storyboard Sequence
+* [Updated User Interface Mockup](User-Interface-Mockup)
+* [Updated Storyboard Sequence](Storyboard-Sequence)
 * [Sprint Planning/Reviews](Sprint-Meetings)
 * Demonstration
 * Tool Use
