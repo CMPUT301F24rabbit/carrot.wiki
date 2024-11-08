@@ -1,7 +1,7 @@
 # Planned to Release for Part 3    
 | User Story ID | Summary     | Story Points | Completed? |
 |-------------  |-------------|--------------|------------|
-| US 01.01.01 | Entrant join specific event waitlist | 2 | N |
+| US 01.01.01 | Entrant join specific event waitlist | 2 | Y |
 | US 01.01.02 | Entrant leave specific event waitlist | 2 | Y |
 | US 01.02.01 | Entrant provide personal information | 2 | Y |
 | US 01.02.02 | Entrant update personal information | 2 | Y |
