@@ -4,7 +4,7 @@
 | US 01.01.01 | Entrant join specific event waitlist | 2 | N |
 | US 01.01.02 | Entrant leave specific event waitlist | 2 | Y |
 | US 01.02.01 | Entrant provide personal information | 2 | Y |
-| US 01.02.02 | Entrant update personal information | 2 | N |
+| US 01.02.02 | Entrant update personal information | 2 | Y |
 | US 01.04.03 | Entrant opt out of receiving notifications from organizers and admin | 2 | N |
 | US 01.04.01 | Entrant receive notification when chosen | 3 | N |
 | US 01.04.02 | Entrant receive notification when not chosen | 3 | N |
