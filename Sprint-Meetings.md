@@ -176,7 +176,8 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 
 <a name="monday-october-28-2024"></a>
 ## Monday October 28 2024
-### Updates:
+### Standup:
+**Updates:**
 * Diego: Worked on fixing the user authentication to meet project requirements. Added edit user and delete user methods.
 * Angela:  I've got things for the EntrantHomeViews but I can't seem to merge it without any conflicts, or without changing 34 other files.
 * James: merged code which allows admin to view all users in a list, finishing up viewing individual profiles and deleting profiles (03.05.01 and 03.02.01 respectively)
@@ -184,7 +185,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Hooriya: I did the UI and testing for the users profile information view. I need some help with firebase stuff to ensure the user information being entered is getting stored. Same with test cases.
 * Vedant: Working on US 01.05.02 right now.
 
-### Blockers:
+**Blockers:**   
 * Diego: Midterm on Friday
 * Angela: Git, and statistics
 * James: not at the moment!
@@ -192,7 +193,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Hooriya: Nothing 
 * Vedant: Little bit behind due to cultural events going on + assignments.
 
-### Working On:
+**Working On:**   
 * Diego: Adding users to wait list, and adding testing
 * Angela: Trying to fix my git commit
 * James: refining profile details, adding testing.
@@ -211,7 +212,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Angela
 * Vedant
 
-Topics Discussed:
+**Topics Discussed:**
 * In person updates and little demos
 * User authentication has been completed
 * What do we want completed for part 3 submission
@@ -220,7 +221,7 @@ Topics Discussed:
     - Revised/Organized the backlog
 * Testing flow of UI
 
-To Do:
+**To Do:**
 * UML
 * User stories in the timeline for part 3
 * Update Figma
@@ -230,16 +231,16 @@ To Do:
     - Pictures are broken therefore constrains for everything also seems broken
 * Views should be split up into Organizer, admin and entrant
 
-## Standups:
-### Updates:
-* Diego:
+### Standups:    
+**Updates:**    
+* Diego:    
 * Angela: I finally merged my stuff haha. I did some prep work for the UML stuff we need. I put it under CRC Revised in the wiki.
 * James: worked on UI tests and unit tests for admin viewing profiles
 * Josh: 1.02.02 is done (updating entrant info), fixing up entrant leaving waitlist.
 * Hooriya: fixing up the profile view and connecting to firebase. Finalizing UI. Worked on waitlist views and waitlist set up.
 * Vedant
 
-### Blockers:
+**Blockers:**   
 * Diego:
 * Angela: Stat Midterm on Saturday :C I also could use some 1on1 time with someone who can show me how they are retrieving things from firebase. I also want to discuss how our lists? Data? Is gonna be set up. 
 * James: having a little trouble writing tests for firebase, i think it has something to do with using mockito but not sure
@@ -247,7 +248,7 @@ To Do:
 * Hooriya
 * Vedant
 
-### Working On:
+**Working On:**    
 * Diego:
 * Angela: I want to get the basics  of EntrantHomeView working, so I'll need to set up an EventArrayAdapter, add some things to the Event Model, and some other things I am sure.
 * James: finishing up all tests, and starting on admin event views
@@ -257,104 +258,126 @@ To Do:
 
 <a name="friday-november-1-2024"></a>
 ## Friday November 1 2024
-### Updates:
+### Standup:   
+**Updates:**     
 * Diego: I was blocked all of yesterday because of a midterm I have today. 
 * Angela: Worked on the EventArrayAdapter, and waiting for feedback or an okay on the pull request
 * James: started working on us 02.06.03 (organizer sees final list of entrants) and 03.01.01 (admin deleting events) as well as unit tests for the event model class
 * Josh: worked on firebase functionality for admin browse events and entrant leave waitlist (very basic, will need to implement with other user stories that are not done yet)
 Also created a PR for this^
-* Hooriya
+* Hooriya: Working on the lottery system that selects entrants for events.
 * Vedant
 
-### Blockers:
+**Blockers:**     
 * Diego:
 * Angela: Stats Midterm tomorrow
 * James:  i have work td and tmrw, but tmrw afternoon i should be set to put all my attention on my tasks for the remaining weekend
 * Josh: catching up on lectures and review for midterm next week (thursday)
-* Hooriya: Still working on lottery system, views and the notification set up
+* Hooriya: None, will be working on this all weekend
 * Vedant
 
-### Working On:
+**Working On:**    
 * Diego: update: I will work on the Firebase set up for events and waitlist, after that you can just call a method in this class and youll be able to edit the database will work on this over the weekend
 * Angela: 02.02.01 with the OrganizerHomeView, 02.05.03, and 01.05.01. 01.01.02 Review once events are all set up. User Tests for the Entrant/Organizer home views after my stats midterm is all done.
-* James: 
+* James: i should be set to put all my attention on my tasks for the remaining weekend   
 * Josh: to work on: make test cases to finish up the user stories (3.04.01, 1.01.02
-* Hooriya: Only this over the weekend, user stories will be done 
-* Vedant
+* Hooriya: User stories   
+* Vedant:   
 
 <a name="monday-november-4-2024"></a>
-## Monday November 4 2024
-### Updates:
-* Diego:  Working on Event Repository and WailList Repository.
+## Monday November 4 2024    
+### Standup:   
+**Update:**      
+* Diego:  Working on Event Repository and WailList Repository. working on 01.01.01 - as an entrant I want to join a waiting list and 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list      
 * Angela: Entrant seems demo worth imo. Only issue I could forsee is editing the profile is a little weird if you make no changes.
-* James: addressed ta feedback for ui mockups, worked a little on uml, added add and delete event methods to event repository, did US 03.01.01 (admin deletes events)
-* Josh:worked on firebase for getting event details and leaving waitlist. added view for viewing event details and organizer managing facility profile
-* Hooriya: worked on user creating new event, (02.01.01) and making the lottery system functional for users, the waitlist views, fixed event creation bugs and adding the limits for event creation.
-* Vedant
+* James: addressed ta feedback for ui mockups, worked a little on uml, added add and delete event methods to event repository, did US 03.01.01 (admin deletes events)    
+* Josh: worked on firebase for getting event details and leaving waitlist. added view for viewing event details and organizer managing facility profile    
+* Hooriya: worked on user creating new event, (02.01.01) and making the lottery system functional for users, the waitlist views, fixed event creation bugs and adding the limits for event creation.    
+* Vedant:    
 
-### Blockers:
-* Diego:
+**Blockers: **  
+* Diego:    
 * Angela: 2 labs due before wednesday and 1 midterm on thursday. I also have a duplicate OrganizerHomeView class somehow?
-* James: Blockers: need organzer to be able to create and view their events, in the mean time i can help with adding descriptions for the backlogs
+* James: Blockers: need organzer to be able to create and view their events, in the mean time i can help with adding descriptions for the backlogs    
 * Josh: midterm thursday and   quizzes on tues/wed. 
 * Hooriya: 
-* Vedant
+* Vedant: Midterm Thursday
 
-### Working On:
-* Diego: 
-working on 01.01.01 - as an entrant I want to join a waiting list and 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list I expect to have them done today
-* Angela: 02.02.01 and 0.06.01, but for that I need to work on OrganizerHomeView, to display like 4 most upcoming events created by the organizer(Not set up yet), which when clickk on title will send to list of all Organizers events, where they can pick the list and then look at its details(EventDetails Activity??) to edit and look at the rejected, waitlisted and accpeted lists. 
-* James: US 02.06.03 (as  an organizer i want to view a list of final entrants). US 02.06.04 (as an organizer i want to cancel entrants that did not sign up)
-* Josh: testing where needed for assigned US.
-* Hooriya: Testing, set up lottery system, get rid of the crashes that keep happening when viewing waitlisted participants, work on leaving/joining waitlist fix 
-* Vedant
+**Working On:**        
+* Diego:    
+* Angela: 02.02.01 and 0.06.01, but for that I need to work on OrganizerHomeView, to display like 4 most upcoming events created by the organizer(Not set up yet), which when clickk on title will send to list of all Organizers events, where they can pick the list and then look at its details(EventDetails Activity??) to edit and look at the rejected, waitlisted and accpeted lists.  
+* James: working on US 02.06.04 (Organizer cancels entrant who did not sign up for event). Can also help with US 02.06.03 since im also assigned that        
+* Josh: testing where needed for assigned US.       
+* Hooriya:  Work on the views of selected applicants for organizer and testing         
+* Vedant: Working on facilty profile and organizer views. Also going to implement verification for email sign up       
 
-<a name="wednesday-november-6-2024"></a>
-## Wednesday November 6 2024
-## Meeting:         
-**Team Members Present:**     
+<a name="wednesday-november-6-2024"></a>    
+## Wednesday November 6 2024        
+## Meeting:           
+**Team Members Present:**            
+* Diego       
+* Angela        
+* James       
+* Hooriya       
+      
+**Topics Discussed:**      
+* Discussed and finished up UML diagram      
+* Reviewed feedback to address from part 2       
+* Divided US that were not demo'able to be completed for Friday          
+      
+**To Do:**        
+* Javadocs      
+* Testing and implementation for user stories        
+* fix the bugs that were happening in the views         
+* Make sure every single user story is demoable       
+
+### Standup:   
+**Updates: **     
+* Diego:  completed edit entrant user tests + valitdation, completed most and tested waitlist firebase methods, users can join waitlists now + unit tests and ui tests    
+* Angela: organizers can now view their own events and the details of those events.     
+* James: working on US 02.06.04 (Organizer cancels entrant who did not sign up for event). Can also help with US 02.06.03 since im also assigned that   
+* Josh:  made tests for BrowseEventsActivity, EventDetailsAdminActivity, and WaitlistActivity (Also made a PR)          
+* Hooriya: I'm working on cancelled accepted and finalized waitlist!!     
+* Vedant:    
+
+**Blockers:**        
+* Diego: test tomorrow        
+* Angela: Emergency vet visit for bilbo this morning, midterm tomorrow that I need to start studying/prepping for      
+* James: having trouble with organizer home not displaying their created events (something to do with parsing error for dates). Also working tmrw      
+* Josh: Midterm tomorrow, will be focusing on this today after lab meeting/ tomorrow.    
+* Hooriya: i had some trouble pushing approved to github though    
+* Vedant:    
+
+**Working On: **    
+* Diego:   
+    - US 02.03.01 -As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list   
+    - US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list   
+    - US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event   
+* Angela: viewing the waitlisted ppl for an event. Im not sure if ill manage to finish that today though.   
+* James: working on US 02.06.04 (Organizer cancels entrant who did not sign up for event). Can also help with US 02.06.03 since im also assigned that    
+* Josh: fixing event details activity- i think we have duplicate views for event details, and when I'm in admin, toast message shows up saying "error fetching waitlist details"       
+* Hooriya: I'm working on cancelled accepted and finalized waitlist!!   
+* Vedant:    
+
+<a name="friday-november-8-2024"></a>
+## Friday November 8 2024
+### End of Pt. 3 Meeting:
+**Members Present:**    
 * Diego
 * Angela
 * James
-* Hooriya
-
-**Topics Discussed:** 
-* Discussed and finished up UML diagram 
-* Ensured all feedback was addressed
-* Went over rubric 
-* Assigned user stories that need to be completed for project part 3    
-
-**To Do:**    
-* Javadocs
-* Testing and implementation for user stories
-* fix the bugs that were happening in the views 
-* Make sure every single user story is demoable
-    
-<a name="friday-november-8-2024"></a>
-## Friday November 8 2024
-### Updates:
-* Diego:
-* Angela:
-* James:
-* Josh:
+* Josh
 * Hooriya
 * Vedant
 
-### Blockers:
-* Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
-* Vedant
+**Discussed:**    
+* Rubric for part 3
+* Demo'able US
+* Testing
 
-### Working On:
-* Diego:
-* Angela:
-* James:
-* Josh:
-* Hooriya
-* Vedant
+**Issues:**    
+* JavaDoc is not working for any of us
+* Lottery event is being extra difficult to implement
 
 ***
 
