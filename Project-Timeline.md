@@ -57,3 +57,4 @@
 | US 02.05.03 | Organizer tell system to draw replacement lottery | 2 | N |
 
 **Total Story Points: 48**          
+**With Project Part 3: 52**
