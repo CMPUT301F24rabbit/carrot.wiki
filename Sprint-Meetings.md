@@ -11,8 +11,8 @@
 [Friday November 1 2024](#friday-november-1-2024)        
 [Monday November 4 2024](#monday-november-4-2024)   
 [Wednesday November 6 2024](#wednesday-november-6-2024)    
-[Friday November 8 2024](#friday-november-8-2024)
-[Part 4 Starts Here](#part-4-start)          
+[Friday November 8 2024](#friday-november-8-2024)          
+[Part 4 Starts Here](#part-4-start)               
  
 <a name="wednesday-october-16-2024"></a>   
 ## Wednesday October 16 2024
