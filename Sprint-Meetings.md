@@ -399,14 +399,15 @@ Also created a PR for this^
   
 <a name="thursday-november-14-2024"></a>
 ## Thursday November 14 2024   
-### Members Present:   
+### Sprint Meeting     
+**Members Present:  ** 
 * Diego   
 * Angela   
 * James   
 * Hooriya   
 * Vedant  
    
-### Topics Discussed:    
+**Topics Discussed:**    
 * Contributing more consistently throughout.    
 * Fix things you break asap       
 * Ask for help      
@@ -419,7 +420,7 @@ Also created a PR for this^
 * Notification changes based off of new push to phone information       
 * Touch base on Sunday re: user stories     
 
-### To Work On:     
+**To Work On: **     
 * Diego:     
     - US 02.05.02 As an organizer I want to set the system to sample a number of attendees   
     - US 02.06.04 As an organizer I want to cancel entrants that did not sign up   
@@ -454,7 +455,7 @@ Also created a PR for this^
 
 <a name="friday-november-15-2024"></a>
 ## Friday November 15 2024
-# Standup:     
+### Standup:     
 **Updates:**        
 * Diego:      
 * Angela:        
@@ -481,7 +482,7 @@ Also created a PR for this^
 
 <a name="monday-november-18-2024"></a>
 ## Monday November 18 2024
-# Standup:     
+### Standup:     
 **Updates:**        
 * Diego:      
 * Angela:        
@@ -508,7 +509,7 @@ Also created a PR for this^
 
 <a name="wednesday-movember-20-2024"></a>
 ## Wednesday November 20 2024      
-# Sprint Meeting    
+## Sprint Meeting    
 Members Present:      
 *    
 Topics Discussed:    
@@ -517,7 +518,7 @@ To Do:
 *   
 
 
-# Standup:     
+### Standup:     
 **Updates:**        
 * Diego:      
 * Angela:        
@@ -544,7 +545,7 @@ To Do:
     
 <a name="friday-november-22-2024"></a>
 ## Friday November 22 2024
-# Standup:     
+### Standup:     
 **Updates:**        
 * Diego:      
 * Angela:        
@@ -570,8 +571,8 @@ To Do:
 * Vedant: 
 
 <a name="monday-november-25-2024"></a>
-Monday November 25 2024
-# Standup:     
+## Monday November 25 2024
+### Standup:     
 **Updates:**        
 * Diego:      
 * Angela:        
@@ -598,7 +599,7 @@ Monday November 25 2024
 
 <a name="wednesday-november-27-2024"></a>
 ## Wednesday November 27 2024    
-# Sprint Meeting    
+### Sprint Meeting    
 Members Present:      
 *    
 Topics Discussed:    
@@ -607,7 +608,7 @@ To Do:
 *   
 
 
-# Standup:     
+### Standup:     
 **Updates:**        
 * Diego:      
 * Angela:        
@@ -635,7 +636,7 @@ To Do:
     
 <a name="friday-november-29-2024"></a>
 ## Friday November 29 2024     
-# Standup:     
+### Standup:     
 **Updates:**        
 * Diego:      
 * Angela:        
