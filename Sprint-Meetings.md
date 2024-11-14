@@ -400,7 +400,7 @@ Also created a PR for this^
 <a name="thursday-november-14-2024"></a>
 ## Thursday November 14 2024   
 ### Sprint Meeting     
-**Members Present:  ** 
+**Members Present:**     
 * Diego   
 * Angela   
 * James   
@@ -420,7 +420,7 @@ Also created a PR for this^
 * Notification changes based off of new push to phone information       
 * Touch base on Sunday re: user stories     
 
-**To Work On: **     
+**To Work On:**     
 * Diego:     
     - US 02.05.02 As an organizer I want to set the system to sample a number of attendees   
     - US 02.06.04 As an organizer I want to cancel entrants that did not sign up   
