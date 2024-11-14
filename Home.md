@@ -31,7 +31,7 @@
 * Tool Use
 
 ## Project Part 4 Deliverables
-* [Addressing Feedback](Feedback-to-Address)
+* [Addressing Feedback](Feedback-to-Address#part-3)
 * Updated Code Base of Prototype
 * Updated Code Documentation
 * Updated Test Cases
