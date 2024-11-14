@@ -53,5 +53,7 @@
 | US 03.03.02 | Admin can remove hashed QR code data | 2 | N |
 | US 03.06.01 | Admin can browse images | 2 | N |
 | US 03.07.01 | Admin can remove facilities that violate policy | 2 | N |
+| US 02.05.02 | Organizer tell system to draw lottery | 2 | N |
+| US 02.05.03 | Organizer tell system to draw replacement lottery | 2 | N |
 
 **Total Story Points: 48**          
