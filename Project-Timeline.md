@@ -39,7 +39,7 @@
 | US 01.03.01 | Entrant upload personal profile picture | 3 | N |
 | US 01.03.02 | Entrant remove personal profile picture | 2 | N |
 | US 01.03.03 | Entrant assigned generic profile picture | 2 | N |
-| US 01.05.02 | Entrant given option to make account when chosen | 2 | N |
+| US 01.05.02 | Entrant accepts to sign-up for event when chosen | 2 | N |
 | US 01.06.01 | Entrant view event details via QR Code | 5 | N |
 | US 01.06.02 | Entrant sign up to event via QR Code | 1 | N |
 | US 02.01.01 | Organizer create unique QR code when creating event | 2 | N |
