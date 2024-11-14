@@ -384,10 +384,76 @@ Also created a PR for this^
 
 # Project Part 4:
 
-[Monday November 11 2024](#monday-november-11-2024)
+## Dates: 
+[Thursday November 14 2024](#thursday-november-14-2024)
+[Friday November 15 2024](#friday-november-15-2024) 
+[Monday November 18 2024](#monday-november-18-2024)
+[Wednesday November 20 2024](#monday-november-20-2024) 
+[Friday November 22 2024](#monday-november-22-2024) 
+[Monday November 25 2024](#monday-november-25-2024) 
+[Wednesday November 27 2024](#monday-november-27-2024) 
+[Friday November 29 2024](#monday-november-29-2024)
+[Monday December 2 2024](#monday-december-2-2024) 
+[Wednesday December 4 2024](#wednesday-december-4-2024) 
+[Friday December 6 2024](#friday-december-6-2024) 
+  
+<a name="thursday-november-14-2024"></a>
+## Thursday November 14 2024   
+### Members Present:   
+* Diego   
+* Angela   
+* James   
+* Hooriya   
+* Vedant  
+   
+### Topics Discussed:    
+* Contributing more consistently throughout.    
+* Fix things you break asap       
+* Ask for help      
+* Better communication     
+    - Look at updates channel on discord        
+    - Don't work on something someone else is        
+* Commit often     
+* Contribute evenly    
+* What user stories we want to do moving forward       
+* Notification changes based off of new push to phone information       
+* Touch base on Sunday re: user stories     
 
-<a name="monday-november-11-2024"></a>
-## Monday November 11 2024
+### To Work On:     
+* Diego:     
+    - US 02.05.02 As an organizer I want to set the system to sample a number of attendees   
+    - US 02.06.04 As an organizer I want to cancel entrants that did not sign up   
+    - US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event     
+    - US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up   
+    - US 02.05.03 (Organizer tell system to draw replacement lottery)      
+* Hooryia & Angela:      
+    - US 01.03.01 Entrant upload personal profile picture         
+    - US 01.03.02 Entrant remove personal profile picture        
+    - US 01.03.03 Entrant assigned generic profile picture      
+    - US 02.04.01 Organizer upload event poster       
+    - US 02.04.02 Organizer update event poster        
+    - US 03.03.01 Admin can remove images       
+    - US 03.06.01 Admin can browse images     
+* James:    
+    - US 02.07.01 - As an organizer I want to send notifications to all entrants     
+    - US 02.07.02 - As an organizer I want to send notifications to selected entrants     
+    - US 02.07.03 - As an organizer I want to send a notification to canceled entrants    
+* Vedant:     
+    - US 02.01.03 Organizer create/manage facility profile     
+    - US 02.02.02 Organizer view joined entrant locations      
+    - US 03.07.01 Admin can remove facilities that violate policy    
+* Josh:    
+    - US 01.06.01 Entrant view event details via QR Code    
+    - US 01.06.02 Entrant sign up to event via QR Code   
+    - US 02.01.01 Organizer create unique QR code when creating event    
+    - US 02.01.02 Organizer store hash data of generated QR Code      
+    - US 03.03.02 Admin can remove hashed QR code data     
+* TA   
+    - How can we fix our Javadocs     
+    - US 01.05.02 What does it mean by register? Does the user accept or provide details on why they are joining the event?     
+
+<a name="friday-november-15-2024"></a>
+## Friday November 15 2024
 ### Updates:
 * Diego:
 * Angela:
@@ -411,5 +477,43 @@ Also created a PR for this^
 * Josh:
 * Hooriya
 * Vedant
+
+<a name="monday-november-18-2024"></a>
+## Monday November 18 2024
+
+<a name="wednesday-movember-20-2024"></a>
+## Wednesday November 20 2024      
+# Sprint Meeting    
+Members Present:      
+*    
+Topics Discussed:    
+*   
+To Do:   
+*   
+
+
+# Standup 
+    
+<a name="friday-november-22-2024"></a>
+## Friday November 22 2024
+
+<a name="monday-november-25-2024"></a>
+Monday November 25 2024
+
+<a name="wednesday-november-27-2024"></a>
+## Wednesday November 27 2024    
+# Sprint Meeting    
+Members Present:      
+*    
+Topics Discussed:    
+*   
+To Do:   
+*   
+
+
+# Standup       
+    
+<a name="friday-november-29-2024"></a>
+
 
 <a name=""></a>
