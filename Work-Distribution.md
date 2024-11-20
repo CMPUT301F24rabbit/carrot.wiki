@@ -114,6 +114,7 @@
 * Added all the javadoc comments on every file - Tried very hard to generate it
 * Continue work on wiki as needed   
 * Fixed bugs in View Events, Event Generation, Leaving Waitlist, waitlist views
+* Updated the backlog for everyone
 * Wrote UI and Unit tests for everything I made for User stories and for all the models
 * Helped with the following user stories:
     - US 02.07.01 (Organizer send notifications to all entrants)
