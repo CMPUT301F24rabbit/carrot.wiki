@@ -109,7 +109,23 @@
 * Also implemented views to pull from firebase for browsing events and see event details
 
 ## Hooriya
-*
+* Worked on UML - making relationships
+* Continuously participated in pull requests and design reviews
+* Added all the javadoc comments on every file - Tried very hard to generate it
+* Continue work on wiki as needed   
+* Fixed bugs in View Events, Event Generation, Leaving Waitlist, waitlist views
+* Wrote UI and Unit tests for everything I made for User stories and for all the models
+* Helped with the following user stories:
+    - US 02.07.01 (Organizer send notifications to all entrants)
+    - US 02.07.02 (Organizer send notification to select entrants)
+    - US 02.07.03 (Organizer send notification to canceled entrants)
+    - US 01.02.01 (User provides information)
+    - US 01.02.02 (User update information) 
+    - US 02.03.01 (Limit number of entrants) 
+* Worked on US - was unable to complete before deadline 
+    - US 02.05.02 (Organizer tell system to draw lottery)
+    - US 02.05.03 (Organizer tell system to draw replacement lottery)
+    - US 01.05.01 (Entrant extra chance to be chosen) 
 
 ## James
 * Worked on following user stories:
