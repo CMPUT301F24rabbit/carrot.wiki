@@ -486,7 +486,7 @@ Also created a PR for this^
 ### Standup:     
 **Updates:**        
 * Diego:      
-* Angela:        
+* Angela: Done some research for image storing        
 * James:       
 * Josh:     
 * Hooriya:       
@@ -494,7 +494,7 @@ Also created a PR for this^
  
 **Blockers:**               
 * Diego:         
-* Angela:     
+* Angela: Image storing is confusing because we need to pay for it? Midterm on Thursday     
 * James:      
 * Josh:     
 * Hooriya:        
@@ -502,7 +502,7 @@ Also created a PR for this^
 
 **Working On:**   
 * Diego:     
-* Angela:     
+* Angela: Setting up images in firebase, and working on image US     
 * James:    
 * Josh:      
 * Hooriya:         
@@ -511,18 +511,50 @@ Also created a PR for this^
 <a name="wednesday-movember-20-2024"></a>
 ## Wednesday November 20 2024      
 ## Sprint Meeting    
-Members Present:      
-*    
-Topics Discussed:    
-*   
-To Do:   
-*   
+**Members Present:**      
+* Diego   
+* Angela   
+* James   
+* Hooriya   
+* Vedant  
+
+**Topics Discussed:**    
+* What User Storys to demo today     
+* Which US are completed for the next weeks sprint    
+* UI Picture choice   
+
+**To Work On:**     
+* Diego:      
+    - US 02.05.03 (Organizer tell system to draw replacement lottery)      
+* Hooriya & Angela:              
+    - US 01.03.02 Entrant remove personal profile picture           
+    - US 02.04.01 Organizer upload event poster       
+    - US 02.04.02 Organizer update event poster        
+    - US 03.03.01 Admin can remove images       
+    - US 03.06.01 Admin can browse images     
+* James:    
+    - US 02.07.01 - As an organizer I want to send notifications to all entrants     
+    - US 02.07.02 - As an organizer I want to send notifications to selected entrants     
+    - US 02.07.03 - As an organizer I want to send a notification to canceled entrants    
+* Vedant:     
+    - US 02.01.03 Organizer create/manage facility profile     
+    - US 02.02.02 Organizer view joined entrant locations      
+    - US 03.07.01 Admin can remove facilities that violate policy    
+* Josh:    
+    - US 01.06.01 Entrant view event details via QR Code    
+    - US 01.06.02 Entrant sign up to event via QR Code   
+    - US 02.01.01 Organizer create unique QR code when creating event    
+    - US 02.01.02 Organizer store hash data of generated QR Code      
+    - US 03.03.02 Admin can remove hashed QR code data     
+* TA   
+    - How can we fix our Javadocs     
+    - US 01.05.02 What does it mean by register? Does the user accept or provide details on why they are joining the event?  
 
 
 ### Standup:     
 **Updates:**        
 * Diego:      
-* Angela:        
+* Angela: Completed US 01.03.03 and US 01.03.01. Set up firebase storage for images and QR codes if needed. Set up a crop feature for profile images.      
 * James:       
 * Josh:     
 * Hooriya:       
@@ -530,7 +562,7 @@ To Do:
  
 **Blockers:**               
 * Diego:         
-* Angela:     
+* Angela: Midterm tomorrow.     
 * James:      
 * Josh:     
 * Hooriya:        
@@ -538,7 +570,7 @@ To Do:
 
 **Working On:**   
 * Diego:     
-* Angela:     
+* Angela: Other Image US I am assigned and UI     
 * James:    
 * Josh:      
 * Hooriya:         
