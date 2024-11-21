@@ -8,7 +8,6 @@
 | US 01.04.03 | Entrant opt out of receiving notifications from organizers and admin | 2 | Y |
 | US 01.04.01 | Entrant receive notification when chosen | 3 | Y |
 | US 01.04.02 | Entrant receive notification when not chosen | 3 | Y |
-| US 01.05.01 | Entrant extra chance to be chosen | 2 | N |
 | US 01.05.03 | Entrant can decline when chosen | 2 | Y |
 | US 01.07.01 | Entrant device authentication | 3 | Y |
 | US 01.08.01 | Entrant warned before joining waitlist with geolocation on | 2 | Y |
@@ -37,18 +36,19 @@
 | US 01.03.01 | Entrant upload personal profile picture | 3 | Y |
 | US 01.03.02 | Entrant remove personal profile picture | 2 | N |
 | US 01.03.03 | Entrant assigned generic profile picture | 2 | Y |
-| US 01.05.02 | Entrant accepts to sign-up for event when chosen | 2 | N |
-| US 01.06.01 | Entrant view event details via QR Code | 5 | N |
-| US 01.06.02 | Entrant sign up to event via QR Code | 1 | N |
-| US 02.01.01 | Organizer create unique QR code when creating event | 2 | N |
+| US 01.05.01 | Entrant extra chance to be chosen | 2 | Y |
+| US 01.05.02 | Entrant accepts to sign-up for event when chosen | 2 | Y |
+| US 01.06.01 | Entrant view event details via QR Code | 5 | Y |
+| US 01.06.02 | Entrant sign up to event via QR Code | 1 | Y |
+| US 02.01.01 | Organizer create unique QR code when creating event | 2 | Y |
 | US 02.01.02 | Organizer store hash data of generated QR Code | 3 | N |
 | US 02.01.03 | Organizer create/manage facility profile | 5 | N |
 | US 02.02.02 | Organizer view joined entrant locations | 5 | N |
 | US 02.04.01 | Organizer upload event poster | 3 | N |
 | US 02.04.02 | Organizer update event poster | 3 | N |
 | US 02.05.02 | Organizer tell system to draw lottery | 2 | Y |
-| US 02.05.03 | Organizer tell system to draw replacement lottery | 2 | Y |
-| US 02.06.04 | Organizer cancel entrants who do not accept | 3 | N |
+| US 02.05.03 | Organizer tell system to draw replacement lottery | 2 | N |
+| US 02.06.04 | Organizer cancel entrants who do not accept | 3 | Y |
 | US 03.03.01 | Admin can remove images | 3 | N |
 | US 03.03.02 | Admin can remove hashed QR code data | 2 | N |
 | US 03.06.01 | Admin can browse images | 2 | N |
