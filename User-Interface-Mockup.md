@@ -1,6 +1,7 @@
 # Screen Designs
 
 ## ADMIN VIEWS
+![Admin-Views]![](https://cdn.discordapp.com/attachments/1284191031419732000/1313272136001130577/Slice_1.png?ex=674f877c&is=674e35fc&hm=13582be36239aa5e9ecc7a7dbdaf7402fdc17b392ebbafd6bb632358f78ae914&)
 ![Admin-Views1](https://github.com/user-attachments/assets/c41e4f0f-1535-4e7c-9774-992a8addafe7)
 ![Admin-Views2](https://github.com/user-attachments/assets/ef6bd2c9-9587-4af1-b5c7-a09b810df7c2)
 ![Admin-Views3](https://github.com/user-attachments/assets/f9248f92-4178-49f8-bac0-c32445797886)
