@@ -234,7 +234,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 
 ### Standups:    
 **Updates:**    
-* Diego:    
+* Diego: Fixed waitlists controllers and notification controllers   
 * Angela: I finally merged my stuff haha. I did some prep work for the UML stuff we need. I put it under CRC Revised in the wiki.
 * James: worked on UI tests and unit tests for admin viewing profiles
 * Josh: 1.02.02 is done (updating entrant info), fixing up entrant leaving waitlist.
@@ -250,7 +250,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Vedant
 
 **Working On:**    
-* Diego:
+* Diego: Fxining UI tests created TestDataHelper.java
 * Angela: I want to get the basics  of EntrantHomeView working, so I'll need to set up an EventArrayAdapter, add some things to the Event Model, and some other things I am sure.
 * James: finishing up all tests, and starting on admin event views
 * Josh: implementing firebase for updating data and some testing
@@ -306,7 +306,7 @@ Also created a PR for this^
 * Vedant: Midterm Thursday
 
 **Working On:**        
-* Diego:    
+* Diego: Fixing UI Tests
 * Angela: 02.02.01 and 0.06.01, but for that I need to work on OrganizerHomeView, to display like 4 most upcoming events created by the organizer(Not set up yet), which when clickk on title will send to list of all Organizers events, where they can pick the list and then look at its details(EventDetails Activity??) to edit and look at the rejected, waitlisted and accpeted lists.  
 * James: working on US 02.06.04 (Organizer cancels entrant who did not sign up for event). Can also help with US 02.06.03 since im also assigned that        
 * Josh: testing where needed for assigned US.       
@@ -474,7 +474,7 @@ Also created a PR for this^
 * Vedant: NA     
 
 **Working On:**   
-* Diego:     
+* Diego: Lottery system   
 * Angela: Setting up images in firebase, and working on image US     
 * James:    
 * Josh:      
