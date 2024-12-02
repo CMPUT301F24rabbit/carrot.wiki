@@ -146,7 +146,13 @@
 
 # Part 4
 ## Diego
-*
+* Worked on fixing UI tests. Fixed almost all of the tests we had for part 3 and added more. 
+* Fix waitlist array adapter
+* Updated Controllers for Events, Notifications, and Waitlist objects
+* Completed the following user stories
+>  * US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
+>  * US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event
+>  * US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation
 
 ## Vedant
 * Worked on the App Geolocation features by integrating API tools.
