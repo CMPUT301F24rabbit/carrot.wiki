@@ -174,7 +174,9 @@
 * Applied the background randomly to Activities/Views when they are visited       
 * Fixed up each xml to make the content easier to read          
 * Created application icon and set it up in android studios          
-* Updated and streamlined older code to update it with new image interfaces         
+* Updated and streamlined older code to update it with new image interfaces
+* Helped update the Wiki with new images and links       
+* Helped with the UML Diagram         
 
 ## Josh
 * Completed User Stories
