@@ -396,7 +396,7 @@ Also created a PR for this^
 [Friday November 29 2024](#monday-november-29-2024)       
 [Monday December 2 2024](#monday-december-2-2024)         
 [Wednesday December 4 2024](#wednesday-december-4-2024)        
-[Friday December 6 2024](#friday-december-6-2024)        
+       
   
 <a name="thursday-november-14-2024"></a>
 ## Thursday November 14 2024   
@@ -453,33 +453,6 @@ Also created a PR for this^
 * TA   
     - How can we fix our Javadocs     
     - US 01.05.02 What does it mean by register? Does the user accept or provide details on why they are joining the event?     
-
-<a name="friday-november-15-2024"></a>
-## Friday November 15 2024
-### Standup:     
-**Updates:**        
-* Diego:      
-* Angela:        
-* James:       
-* Josh:     
-* Hooriya:       
-* Vedant:    
- 
-**Blockers:**               
-* Diego:         
-* Angela:     
-* James:      
-* Josh:     
-* Hooriya:        
-* Vedant:      
-
-**Working On:**   
-* Diego:     
-* Angela:     
-* James:    
-* Josh:      
-* Hooriya:         
-* Vedant:        
 
 <a name="monday-november-18-2024"></a>
 ## Monday November 18 2024
@@ -581,7 +554,7 @@ Also created a PR for this^
 ### Standup:     
 **Updates:**        
 * Diego:      
-* Angela:        
+* Angela: Got materials together to make the determanistically generated profile pictures        
 * James:       
 * Josh:     
 * Hooriya:       
@@ -589,7 +562,7 @@ Also created a PR for this^
  
 **Blockers:**               
 * Diego:         
-* Angela:     
+* Angela: 2 labs due early next week. Firebase url/uri generation is a pain.     
 * James:      
 * Josh:     
 * Hooriya:        
@@ -597,7 +570,7 @@ Also created a PR for this^
 
 **Working On:**   
 * Diego:     
-* Angela:     
+* Angela: Those profile pictures.    
 * James:    
 * Josh:      
 * Hooriya:         
@@ -608,71 +581,60 @@ Also created a PR for this^
 ### Standup:     
 **Updates:**        
 * Diego:      
-* Angela:        
-* James:       
-* Josh:     
-* Hooriya:       
-* Vedant:    
+* Angela: Had big issues with my statistics homework this weekend. I didn't get as much done as I'd like, but I will have my stuff done by tomorrow if not wednesday for sure.              
+* James: Worked on organizer send notification user stories, created new notification type cancelled (02.06.03), updated UI tests for both organizer viewing waitlists and sending notifications (see above), will be making a pull request later today              
+* Josh: Worked on admin deleting stored QR, it looks to be working on my end but will do some more testing     
+* Hooriya: Worked on event posters. It's working but the wrong URL is being generated so its not saving to firebase correctly. I made the profile pics though lol           
+* Vedant: working on US 01.08.01 (Entrant - geolocation warning), US 02.02.02 (Organizer - map to see entrant locations), US 02.02.03 (Organizer - enable/disable geolocation requirement). Learning the API to make it work like intended        
  
 **Blockers:**               
 * Diego:         
-* Angela:     
-* James:      
-* Josh:     
+* Angela: Lab due wednesday, I'm hoping its not difficult        
+* James: math homework, working thursday, but overall should have enough time this week           
+* Josh: working on 2 other group projects for different classes🥲           
 * Hooriya:        
-* Vedant:      
+* Vedant: Have 3 more assignments due end of the week        
 
 **Working On:**   
 * Diego:     
-* Angela:     
-* James:    
-* Josh:      
-* Hooriya:         
-* Vedant: 
+* Angela: 1) Determanistically assign profile pics, and then on deletion reassign them 2)  Goldify things (profile pics and bg carrot) 3) Work on tests and UI         
+* James: looking to see if anyone needs any help with any user stories theyre struggling with, or to lighten the load. Let me know!     
+* Josh: polishing methods for QR codes and maybe some UI           
+* Hooriya: Finish the event poster and work on admin view of posters and UI          
+* Vedant:  finish off geolocation and brush up some UI elements     
 
 <a name="wednesday-november-27-2024"></a>
 ## Wednesday November 27 2024    
 ### Sprint Meeting    
 Members Present:      
-*    
+* Diego
+* Angela    
+* James    
+* Hooriya    
+* Josh     
+                 
 Topics Discussed:    
-*   
+* What is left for our team to do  
+    - Map/Locations
+    - Poster Images
+    - Facility Profiles
+    - Tests
+    - Admin Image viewing/removing    
+* How we should be presenting    
+* What stretch goals we would like to do    
+        
 To Do:   
-*   
-
-
-### Standup:     
-**Updates:**        
-* Diego:      
-* Angela:        
-* James:       
-* Josh:     
-* Hooriya:       
-* Vedant:    
- 
-**Blockers:**               
-* Diego:         
-* Angela:     
-* James:      
-* Josh:     
-* Hooriya:        
-* Vedant:      
-
-**Working On:**   
-* Diego:     
-* Angela:     
-* James:    
-* Josh:      
-* Hooriya:         
-* Vedant: 
-      
+* Figure out issue with firebase storage image urls    
+* Make sure we can get Java doc early this time    
+* Application Icon change     
+   
     
 <a name="friday-november-29-2024"></a>
 ## Friday November 29 2024     
 ### Standup:     
 **Updates:**        
 * Diego:      
-* Angela:        
+* Angela: Nothing       
 * James:       
 * Josh:     
 * Hooriya:       
@@ -680,7 +642,7 @@ To Do:
  
 **Blockers:**               
 * Diego:         
-* Angela:     
+* Angela: I have my last OM Lab due tonight, and I've been catching up on the lectures requrired for it and doing the lab       
 * James:      
 * Josh:     
 * Hooriya:        
@@ -688,10 +650,39 @@ To Do:
 
 **Working On:**   
 * Diego:     
-* Angela:     
+* Angela: Finish all image things and help Hooriya with the posterssss    
 * James:    
 * Josh:      
 * Hooriya:         
-* Vedant: 
+* Vedant:
 
-<a name=""></a>
+<a name="monday-december-2-2024"></a>
+## Monday December 2 2024     
+### Sprint Meeting    
+Members Present:      
+* Diego
+* Angela    
+* James    
+* Hooriya    
+* Josh
+* Vedant     
+                 
+Topics Discussed:    
+* What is left for our team to do  
+    - Small bugs
+    - UI
+    - UML Diagram
+    - FIGMA/Storyboard
+    - Stretch goals  
+    - Testing  
+        
+To Do:   
+* Keep working hard and get as many stretch goals as possible done! 
+
+<a name="wednesday-december-4-2024"></a>
+## Wednesday December 4 2024  
+### Sprint Meeting    
+**Members Present:**           
+* Everyone better be here or there will be consequences       
+
+**Notes on Demo:**        
