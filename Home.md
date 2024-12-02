@@ -40,4 +40,4 @@
 * [Final Storyboard Sequence](https://github.com/CMPUT301F24rabbit/carrot/wiki/Final-Storyboard-Sequence)
 * [Sprint Planning/Reviews](Sprint-Meetings#part-4-start)
 * Demonstration
-* [Work Distribution](Work-Distribution)
+* [Work Distribution](https://github.com/CMPUT301F24rabbit/carrot/wiki/Work-Distribution#part-4)
