@@ -34,7 +34,7 @@
 | User Story ID | Summary     | Story Points | Completed? |
 |-------------  |-------------|--------------|------------|
 | US 01.03.01 | Entrant upload personal profile picture | 3 | Y |
-| US 01.03.02 | Entrant remove personal profile picture | 2 | N |
+| US 01.03.02 | Entrant remove personal profile picture | 2 | Y |
 | US 01.03.03 | Entrant assigned generic profile picture | 2 | Y |
 | US 01.05.01 | Entrant extra chance to be chosen | 2 | Y |
 | US 01.05.02 | Entrant accepts to sign-up for event when chosen | 2 | Y |
