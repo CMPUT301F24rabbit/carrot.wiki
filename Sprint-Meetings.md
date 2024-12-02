@@ -142,7 +142,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 * Vedant: Midterm tmr and Midterm Thursday
 
 ### Working On:
-* Diego:
+* Diego: The javadoc is having issues
 * Angela: The java classes for EntrantHomeView and OrganizerHomeView and more visuals for the log in stuff. WIKI AND FEEDBACK AS WELL
 * James: Finishing my user stories I'm currently working on
 * Josh:  I want to get started on 1.02.02(entrant update information) today if I can finish lab 8 early
@@ -152,7 +152,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 <a name="friday-october-25-2024"></a>
 ## Friday October 25 2024
 ### Updates:
-* Diego:
+* Diego: working on generating java doc
 * Angela: Worked on the wiki and new versions of the crc cards, which will be handy for the uml diagram
 * James:  worked on method for getting all users from firebase and displaying them on adminAllUsersActivity (US 03.05.01)
 * Josh: have not worked on a lot since wednesday, but I plan to finish US 1.02.02 (entrant updating personal information) and figure stuff out in firebase
