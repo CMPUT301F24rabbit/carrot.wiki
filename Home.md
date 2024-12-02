@@ -33,7 +33,7 @@
 ## Project Part 4 Deliverables
 * [Addressing Feedback](Feedback-to-Address#part-3)
 * Updated Code Base of Prototype
-* Updated Code Documentation
+* [Updated Code Documentation](https://github.com/CMPUT301F24rabbit/carrot/tree/part3)
 * Updated Test Cases
 * [Updated Project Backlog](https://github.com/orgs/CMPUT301F24rabbit/projects/1/views/1)
 * Updated User Interface Mockups
