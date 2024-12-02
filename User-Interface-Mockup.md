@@ -14,8 +14,4 @@
 
 ## ENTRANT VIEWS
 ![Entrant-ViewsNew](https://cdn.discordapp.com/attachments/1284190933411434499/1313267299972550686/Entrant_View_Mock_Up.png?ex=674f82fb&is=674e317b&hm=ed9449c8db16efe6bb41af13260080e53217e1664ac67ec9977b5e121c5fd566&)
-![Entrant-Views1](https://github.com/user-attachments/assets/b23061a8-c844-492e-800c-2d796e65be1d)
-![Entrant-Views2](https://github.com/user-attachments/assets/26e5b4ad-aca2-47cf-94b4-3ebf8a9b690e)
-![Entrant-Views3](https://github.com/user-attachments/assets/6c804103-aabe-49b0-954f-185e105c7e6e)
-![Entrant-Views4](https://github.com/user-attachments/assets/9d5e2334-a338-450f-892f-232d254660ad)
 
