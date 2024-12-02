@@ -153,7 +153,8 @@
 
 ## Angela
 * Set up Firebase Storage folders and permissions       
-* Completed the following User Stories:        
+* Completed the following User Stories: 
+    - US 01.03.01       
     - US 01.03.02         
     - US 01.03.03       
 * Fixed a bunch of code that needed to pull profile images and poster images         
