@@ -160,6 +160,7 @@
 * Created Map views in the app to either see the facility location or where the entrants are located
 * Fixed UI elements and got rid of redundant objects and code
 * Updated Backlogs
+* Worked on UML Diagram
 
 ## Angela
 * Set up Firebase Storage folders and permissions       
