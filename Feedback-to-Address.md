@@ -53,7 +53,7 @@
 ## Documentation
 
 - [x] Documentation for all model classes and methods is complete and clear.
-- [ ] Consider adding more documentation on more complex classes or methods, such as EventRepository, for better clarity.
+- [x] Consider adding more documentation on more complex classes or methods, such as EventRepository, for better clarity.
 -- Model classes and methods are well-documented
 
 ## Test Cases
@@ -65,7 +65,7 @@
 
 ## UML Design
 - [x] The UML is clear and demonstrates proper separation of concerns.
-- [ ] Consider adding additional notes to classes like EventRepository to enhance clarity.
+- [x] Consider adding additional notes to classes like EventRepository to enhance clarity.
 -- UML diagram is clear and well-organized
 
 ## Sprint Planning and Reviews
@@ -82,5 +82,5 @@
 -- Consistent tool usage across the team
 
 ## Relative Quality
-- [ ] UI improvements are needed. Consider enhancing the visual design for a better user experience.
+- [x] UI improvements are needed. Consider enhancing the visual design for a better user experience.
 -- Good overall quality, with room for UI improvement
