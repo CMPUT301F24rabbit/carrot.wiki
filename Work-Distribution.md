@@ -152,7 +152,17 @@
 *
 
 ## Angela
-*
+* Set up Firebase Storage folders and permissions       
+* Completed the following User Stories:        
+    - US 01.03.02         
+    - US 01.03.03       
+* Fixed a bunch of code that needed to pull profile images and poster images         
+* Hooriya and I created all of the deterministically generated profile images         
+* Created the background images       
+* Applied the background randomly to Activities/Views when they are visited       
+* Fixed up each xml to make the content easier to read          
+* Created application icon and set it up in android studios          
+* Updated and streamlined older code to update it with new image interfaces         
 
 ## Josh
 *
