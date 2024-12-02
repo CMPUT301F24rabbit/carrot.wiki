@@ -144,7 +144,7 @@ here is the progress made so far https://github.com/CMPUT301F24rabbit/carrot/com
 ### Working On:
 * Diego:
 * Angela: The java classes for EntrantHomeView and OrganizerHomeView and more visuals for the log in stuff. WIKI AND FEEDBACK AS WELL
-* James:
+* James: Finishing my user stories I'm currently working on
 * Josh:  I want to get started on 1.02.02(entrant update information) today if I can finish lab 8 early
 * Hooriya: Getting started on Organizer user stories 
 * Vedant
