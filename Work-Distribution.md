@@ -149,7 +149,17 @@
 *
 
 ## Vedant
-*
+* Worked on the App Geolocation features by integrating API tools.
+    - US 01.08.01
+    - US 02.02.02
+    - US 02.02.03
+    - US 02.06.02
+    - US 02.01.03
+* Updated the UI elements for Facility profiles for a smoother flow
+* Added utility to the app that is gets the users current location on sign-up
+* Created Map views in the app to either see the facility location or where the entrants are located
+* Fixed UI elements and got rid of redundant objects and code
+* Updated Backlogs
 
 ## Angela
 * Set up Firebase Storage folders and permissions       
