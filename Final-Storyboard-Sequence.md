@@ -4,6 +4,7 @@
 ![UserStoryboard](https://github.com/user-attachments/assets/a3b80e29-d753-448a-a64e-0ede43c37819)
 
 ### Organizer
+![OrganizerStoryboard](https://github.com/user-attachments/assets/d2d4543c-3f5b-4bec-838c-447902b547ed)
 
 ### Admin
-![Frame 8](https://github.com/user-attachments/assets/5917d549-571b-454b-a6fa-8934e5c113fe)
+![AdminStoryboard](https://github.com/user-attachments/assets/95f193f5-6ab2-4249-ae3f-165b820b517d)
