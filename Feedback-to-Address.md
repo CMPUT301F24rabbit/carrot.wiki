@@ -38,47 +38,49 @@
 
 # Part 3
 
-Feedback
+## Feedback
 
-Addressed all the feedback and tracked. 
+- [x] Addressed all the feedback and tracked. 
 
-Code base/prototype
+## Code Base/Prototype
 
-The code is organized, readable, and follows Java naming conventions. Does error checking. 
+- [x] The code is well-organized, readable, and adheres to Java naming conventions.
+- [x] Error handling is properly implemented across the codebase.
+- [] Ensure the codebase is regularly updated to reflect changes made during sprints.
 
-Documentation
+-- Code is well-organized and adheres to best practices
 
-All model classes and methods are correctly documented.
+## Documentation
 
-Test Cases
+- [x] Documentation for all model classes and methods is complete and clear.
+- [] Consider adding more documentation on more complex classes or methods, such as EventRepository, for better clarity.
+-- Model classes and methods are well-documented
 
-Comprehensive Unit tests are written for the classes and comprehensive intent tests are written for the implemented user stories Some UI tests failed.
+## Test Cases
+- [x] Unit tests are comprehensive, covering the core logic of the application.
+- [x] Intent tests are comprehensive and well-implemented for the user stories.
+- [x] Some UI tests failed. Investigate and fix any issues to ensure full test coverage.
+-- Well-written tests for core functionality
+-- UI tests need some improvement
 
-OO Design
+## UML Design
+- [x] The UML is clear and demonstrates proper separation of concerns.
+- [] Consider adding additional notes to classes like EventRepository to enhance clarity.
+-- UML diagram is clear and well-organized
 
-UML is good. Separation of concerns is followed. Several blocks of useful notes can be added, for example, notes about the EvenRepository class could be added beside it.
+## Sprint Planning and Reviews
+- [x] Sprint plans are detailed and up-to-date in the wiki.
+- [x] Review meetings are being held, with progress updates from all members.
+-- Sprint plans are comprehensive and well-maintained
 
-Backlog
+## Demo
+- [x] All user stories for Part 3 are demoed, and all members are present.
+-- Demo covers all required user stories
 
-The backlog is up-to-date and shows the user stories that are complete at this checkpoint. 
+## Tool Use
+- [x] All team members are using GitHub consistently and regularly.
+-- Consistent tool usage across the team
 
-UI Mockups, Storyboard Sequences
-
-UI Mockups and the storyboard are updated.
-
-Sprint Planning and Reviews
-
-Comprehensive sprint plans are available in the wiki.
-
-Demo
-
-All user stories for project part 3 are demoed and all members are present.
-
-Tool Use
-
-All team members use GitHub regularly and consistently.
-
-Relative Quality
-
-UI needs to be improved.
-
+## Relative Quality
+- [] UI improvements are needed. Consider enhancing the visual design for a better user experience.
+-- Good overall quality, with room for UI improvement
