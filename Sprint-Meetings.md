@@ -458,7 +458,7 @@ Also created a PR for this^
 ## Monday November 18 2024
 ### Standup:     
 **Updates:**        
-* Diego:      
+* Diego: Worked on Waitlists limits and notifications    
 * Angela: Done some research for image storing        
 * James:       
 * Josh:     
@@ -526,7 +526,7 @@ Also created a PR for this^
 
 ### Standup:     
 **Updates:**        
-* Diego:      
+* Diego:  Completed 5 US including lottery system, accepting/declining notifications   
 * Angela: Completed US 01.03.03 and US 01.03.01. Set up firebase storage for images and QR codes if needed. Set up a crop feature for profile images.      
 * James:       
 * Josh:     
@@ -534,7 +534,7 @@ Also created a PR for this^
 * Vedant:    
  
 **Blockers:**               
-* Diego:         
+* Diego:  None       
 * Angela: Midterm tomorrow.     
 * James:      
 * Josh:     
@@ -580,7 +580,7 @@ Also created a PR for this^
 ## Monday November 25 2024
 ### Standup:     
 **Updates:**        
-* Diego:      
+* Diego: Fixing UI tests and minor bugs     
 * Angela: Had big issues with my statistics homework this weekend. I didn't get as much done as I'd like, but I will have my stuff done by tomorrow if not wednesday for sure.              
 * James: Worked on organizer send notification user stories, created new notification type cancelled (02.06.03), updated UI tests for both organizer viewing waitlists and sending notifications (see above), will be making a pull request later today              
 * Josh: Worked on admin deleting stored QR, it looks to be working on my end but will do some more testing     
@@ -588,7 +588,7 @@ Also created a PR for this^
 * Vedant: working on US 01.08.01 (Entrant - geolocation warning), US 02.02.02 (Organizer - map to see entrant locations), US 02.02.03 (Organizer - enable/disable geolocation requirement). Learning the API to make it work like intended        
  
 **Blockers:**               
-* Diego:         
+* Diego:  None      
 * Angela: Lab due wednesday, I'm hoping its not difficult        
 * James: math homework, working thursday, but overall should have enough time this week           
 * Josh: working on 2 other group projects for different classes🥲           
@@ -649,7 +649,7 @@ To Do:
 * Vedant:      
 
 **Working On:**   
-* Diego:     
+* Diego:  Fixing UI tests and fixing bugs related to notifcations   
 * Angela: Finish all image things and help Hooriya with the posterssss    
 * James:    
 * Josh:      
