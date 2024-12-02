@@ -35,7 +35,7 @@
 * Updated Code Base of Prototype
 * Updated Code Documentation
 * Updated Test Cases
-* Updated Project Backlog
+* [Updated Project Backlog](https://github.com/orgs/CMPUT301F24rabbit/projects/1/views/1)
 * Updated User Interface Mockups
 * Updated Storyboard Sequence
 * [Sprint Planning/Reviews](Sprint-Meetings#part-4-start)
