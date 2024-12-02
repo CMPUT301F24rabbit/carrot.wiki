@@ -179,7 +179,20 @@
 *
 
 ## Hooriya
-*
+* Set up firebase for posters
+* made the deterministically generated profile pictures
+* Completed user stories:
+    - US 02.04.01
+    - US 02.04.02
+    - US 03.06.01
+    - US 03.03.01
+* Updated all the views which require the events poster to be uploaded
+* Updated the whole UI 
+* Fixed a lot of the bugs
+* Worked on UML
+* Updated backlog and figma 
+* UI test for create event
+* Generated javadoc + added the comments
 
 ## James
 * Completed user stories:
