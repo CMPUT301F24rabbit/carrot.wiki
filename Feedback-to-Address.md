@@ -38,4 +38,47 @@
 
 # Part 3
 
-`PUT ALL THE FEEDBACK WE GOT FROM THE TA IN HERE AS A RECORD`
+Feedback
+
+Addressed all the feedback and tracked. 
+
+Code base/prototype
+
+The code is organized, readable, and follows Java naming conventions. Does error checking. 
+
+Documentation
+
+All model classes and methods are correctly documented.
+
+Test Cases
+
+Comprehensive Unit tests are written for the classes and comprehensive intent tests are written for the implemented user stories Some UI tests failed.
+
+OO Design
+
+UML is good. Separation of concerns is followed. Several blocks of useful notes can be added, for example, notes about the EvenRepository class could be added beside it.
+
+Backlog
+
+The backlog is up-to-date and shows the user stories that are complete at this checkpoint. 
+
+UI Mockups, Storyboard Sequences
+
+UI Mockups and the storyboard are updated.
+
+Sprint Planning and Reviews
+
+Comprehensive sprint plans are available in the wiki.
+
+Demo
+
+All user stories for project part 3 are demoed and all members are present.
+
+Tool Use
+
+All team members use GitHub regularly and consistently.
+
+Relative Quality
+
+UI needs to be improved.
+
