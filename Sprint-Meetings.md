@@ -462,7 +462,7 @@ Also created a PR for this^
 * Angela: Done some research for image storing        
 * James:       
 * Josh:     
-* Hooriya:       
+* Hooriya: Assigned myself to the images user stories with angie, looking into implementation since firebase storage is paid now
 * Vedant:    
  
 **Blockers:**               
@@ -478,7 +478,7 @@ Also created a PR for this^
 * Angela: Setting up images in firebase, and working on image US     
 * James:    
 * Josh:      
-* Hooriya:         
+* Hooriya: Images        
 * Vedant: 
 
 <a name="wednesday-movember-20-2024"></a>
@@ -530,7 +530,7 @@ Also created a PR for this^
 * Angela: Completed US 01.03.03 and US 01.03.01. Set up firebase storage for images and QR codes if needed. Set up a crop feature for profile images.      
 * James:       
 * Josh:     
-* Hooriya:       
+* Hooriya: Was too swamped with work to complete any user stories but I did look at implementing event poster functionality.       
 * Vedant:    
  
 **Blockers:**               
@@ -546,7 +546,7 @@ Also created a PR for this^
 * Angela: Other Image US I am assigned and UI     
 * James:    
 * Josh:      
-* Hooriya:         
+* Hooriya: Event posters and admin         
 * Vedant: 
     
 <a name="friday-november-22-2024"></a>
@@ -557,7 +557,7 @@ Also created a PR for this^
 * Angela: Got materials together to make the determanistically generated profile pictures        
 * James:       
 * Josh:     
-* Hooriya:       
+* Hooriya: Working on the functionality to upload event poster       
 * Vedant:    
  
 **Blockers:**               
@@ -565,7 +565,7 @@ Also created a PR for this^
 * Angela: 2 labs due early next week. Firebase url/uri generation is a pain.     
 * James:      
 * Josh:     
-* Hooriya:        
+* Hooriya: Firebase is giving me a lot of trouble with the urls and storing them         
 * Vedant:      
 
 **Working On:**   
@@ -637,7 +637,7 @@ To Do:
 * Angela: Nothing       
 * James:       
 * Josh:     
-* Hooriya:       
+* Hooriya: Got done with the firebase poster upload and updating, getting some bugs about it updating a little late. I'll merge when I figure it out. Working on admins view of images and UI now.     
 * Vedant:    
  
 **Blockers:**               
