@@ -463,7 +463,7 @@ Also created a PR for this^
 * James:       
 * Josh:     
 * Hooriya: Assigned myself to the images user stories with angie, looking into implementation since firebase storage is paid now
-* Vedant:    
+* Vedant: NA   
  
 **Blockers:**               
 * Diego:         
@@ -471,7 +471,7 @@ Also created a PR for this^
 * James:      
 * Josh:     
 * Hooriya:        
-* Vedant:      
+* Vedant: NA     
 
 **Working On:**   
 * Diego:     
@@ -479,7 +479,7 @@ Also created a PR for this^
 * James:    
 * Josh:      
 * Hooriya: Images        
-* Vedant: 
+* Vedant: Geolocation
 
 <a name="wednesday-movember-20-2024"></a>
 ## Wednesday November 20 2024      
@@ -531,7 +531,7 @@ Also created a PR for this^
 * James:       
 * Josh:     
 * Hooriya: Was too swamped with work to complete any user stories but I did look at implementing event poster functionality.       
-* Vedant:    
+* Vedant: Had too much work to do any work    
  
 **Blockers:**               
 * Diego:  None       
@@ -539,7 +539,7 @@ Also created a PR for this^
 * James:      
 * Josh:     
 * Hooriya:        
-* Vedant:      
+* Vedant: NA     
 
 **Working On:**   
 * Diego:     
@@ -547,7 +547,7 @@ Also created a PR for this^
 * James:    
 * Josh:      
 * Hooriya: Event posters and admin         
-* Vedant: 
+* Vedant: UI
     
 <a name="friday-november-22-2024"></a>
 ## Friday November 22 2024
@@ -558,7 +558,7 @@ Also created a PR for this^
 * James:       
 * Josh:     
 * Hooriya: Working on the functionality to upload event poster       
-* Vedant:    
+* Vedant: NA   
  
 **Blockers:**               
 * Diego:         
@@ -566,7 +566,7 @@ Also created a PR for this^
 * James:      
 * Josh:     
 * Hooriya: Firebase is giving me a lot of trouble with the urls and storing them         
-* Vedant:      
+* Vedant: Assignments for other classes     
 
 **Working On:**   
 * Diego:     
@@ -574,7 +574,7 @@ Also created a PR for this^
 * James:    
 * Josh:      
 * Hooriya:         
-* Vedant: 
+* Vedant: Geolocation
 
 <a name="monday-november-25-2024"></a>
 ## Monday November 25 2024
@@ -638,7 +638,7 @@ To Do:
 * James: Testing all user stories, working on US 03.07.01 (admin deletes facility profiles), overall looking for and fixing general bugs.       
 * Josh:     
 * Hooriya: Got done with the firebase poster upload and updating, getting some bugs about it updating a little late. I'll merge when I figure it out. Working on admins view of images and UI now.     
-* Vedant:    
+* Vedant: Finished up Geolocation  
  
 **Blockers:**               
 * Diego:         
@@ -646,7 +646,7 @@ To Do:
 * James: Work on Saturday but after, will have time rest of the weekend.     
 * Josh:     
 * Hooriya:        
-* Vedant:      
+* Vedant: Assignments for other classes     
 
 **Working On:**   
 * Diego:  Fixing UI tests and fixing bugs related to notifcations   
@@ -654,7 +654,7 @@ To Do:
 * James: Completing testing user stories, US 03.07.01.   
 * Josh:      
 * Hooriya:         
-* Vedant:
+* Vedant: Working on testing
 
 <a name="monday-december-2-2024"></a>
 ## Monday December 2 2024     
