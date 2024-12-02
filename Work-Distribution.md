@@ -177,7 +177,17 @@
 * Updated and streamlined older code to update it with new image interfaces         
 
 ## Josh
-*
+* Completed User Stories
+    - US 01.06.01
+    - US 01.06.02
+    - US 02.01.01
+    - US 02.01.02
+    - US 03.03.02
+* Set up firebase to be updated relating to QR code
+* Updated necessary classes and .xml files related to generating and displaying QR codes
+* Tested and made sure QR codes worked as intended
+* Updated GitHub Backlog for completed User Stories
+
 
 ## Hooriya
 * Set up firebase for posters
