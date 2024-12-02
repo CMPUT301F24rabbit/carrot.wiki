@@ -635,7 +635,7 @@ To Do:
 **Updates:**        
 * Diego:      
 * Angela: Nothing       
-* James:       
+* James: Testing all user stories, working on US 03.07.01 (admin deletes facility profiles), overall looking for and fixing general bugs.       
 * Josh:     
 * Hooriya: Got done with the firebase poster upload and updating, getting some bugs about it updating a little late. I'll merge when I figure it out. Working on admins view of images and UI now.     
 * Vedant:    
@@ -643,7 +643,7 @@ To Do:
 **Blockers:**               
 * Diego:         
 * Angela: I have my last OM Lab due tonight, and I've been catching up on the lectures requrired for it and doing the lab       
-* James:      
+* James: Work on Saturday but after, will have time rest of the weekend.     
 * Josh:     
 * Hooriya:        
 * Vedant:      
@@ -651,7 +651,7 @@ To Do:
 **Working On:**   
 * Diego:  Fixing UI tests and fixing bugs related to notifcations   
 * Angela: Finish all image things and help Hooriya with the posterssss    
-* James:    
+* James: Completing testing user stories, US 03.07.01.   
 * Josh:      
 * Hooriya:         
 * Vedant:
