@@ -36,8 +36,8 @@
 * [Updated Code Documentation]
 * Updated Test Cases
 * [Updated Project Backlog](https://github.com/orgs/CMPUT301F24rabbit/projects/1/views/1)
-* Updated User Interface Mockups
-* [Updated Storyboard Sequence](https://github.com/CMPUT301F24rabbit/carrot/wiki/Final-Storyboard-Sequence)
+* [Updated User Interface Mockups](User-Interface-Mockup)
+* [Final Storyboard Sequence](https://github.com/CMPUT301F24rabbit/carrot/wiki/Final-Storyboard-Sequence)
 * [Sprint Planning/Reviews](Sprint-Meetings#part-4-start)
 * Demonstration
 * Tool Use
