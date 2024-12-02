@@ -172,5 +172,13 @@
 *
 
 ## James
-* 
+* Completed user stories:
+    - US 03.07.01
+    - US 02.07.01
+    - US 02.07.02
+    - US 02.07.03
+* Fixed AdminHomeView to display previews of each browsing list
+* Helped with displaying facility profile details on event details
+* UI tests for OrganizerNotificationTest, OrganizerWaitlistTest, FacilityProfileTest
+* fixed general bugs with waitlist size      
 
